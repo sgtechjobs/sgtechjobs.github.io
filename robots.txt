@@ -1,0 +1,17 @@
+# Search engines and link previews may read the site. Other bots are asked not to.
+User-agent: Googlebot
+User-agent: Google-InspectionTool
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: LinkedInBot
+User-agent: Twitterbot
+User-agent: facebookexternalhit
+User-agent: TelegramBot
+User-agent: Slackbot-LinkExpanding
+Allow: /
+
+User-agent: *
+Disallow: /
+
+Sitemap: https://sgtechjobs.github.io/sitemap.xml
