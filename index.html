@@ -1,0 +1,1021 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://sgtechjobs.goatcounter.com; connect-src 'self' https://sgtechjobs.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="2,600+ tech and finance jobs in Singapore, with pay where it is listed. From employers&#x27; careers sites, MyCareersFuture, Hacker News and Levels.fyi. Free, no account.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SG Tech Jobs: Singapore tech and finance jobs">
+<meta property="og:description" content="2,600+ tech and finance jobs in Singapore, with pay where it is listed. From employers&#x27; careers sites, MyCareersFuture, Hacker News and Levels.fyi. Free, no account.">
+<link rel="canonical" href="https://sgtechjobs.github.io/">
+<meta property="og:url" content="https://sgtechjobs.github.io/">
+<meta property="og:image" content="https://sgtechjobs.github.io/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "SG Tech Jobs", "url": "https://sgtechjobs.github.io/"}</script>
+<meta name="google-site-verification" content="ywEKHJZNBRoLj3IxQV1XkPkHiaxjB534VxuU4DGMeHM">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SG Tech Jobs: Singapore tech and finance jobs</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script id="theme-setup">
+// Before anything is drawn, so a saved choice never flashes the other mode. With none saved, the device decides.
+try { const saved = localStorage.getItem("theme"); if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved; } catch {}
+</script>
+<style>
+/* The colours match public/pages.css, which styles the public site's other pages. */
+:root { color-scheme: light dark;
+  --bg:light-dark(#f6f7f9, #0b0f14); --panel:light-dark(#fff, #121820); --raised:light-dark(#f8f9fb, #161e28); --ink:light-dark(#111827, #e5e7eb);
+  --soft:light-dark(#5b6472, #9ca3af); --line:light-dark(#e5e7eb, #1f2937); --line-strong:light-dark(#d1d5db, #374151); --field:light-dark(#858e9c, #6b7688);
+  --accent:light-dark(#047857, #34d399); --accent-hover:light-dark(#065f46, #6ee7b7); --accent-ink:light-dark(#fff, #04261a); --tint:light-dark(#ecfdf5, #0f2a20);
+  --bar:light-dark(#6cc7a4, #1f7a5a); --warn:light-dark(#92400e, #fbbf24); --warn-bg:light-dark(#fffbeb, #2a1f07);
+  --band:light-dark(#063c2e, #08261e); --band-soft:#b5d9cb; --focus:var(--accent); }
+:root[data-theme=light] { color-scheme: light; } :root[data-theme=dark] { color-scheme: dark; }
+* { box-sizing:border-box; } [hidden] { display:none !important; } html { scroll-padding-top:76px; }  /* clear of the sticky header */
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 Inter, "Segoe UI", system-ui, -apple-system, sans-serif; -webkit-font-smoothing:antialiased; }
+h1, h2, h3, h4, p { margin:0; } h2 { font-size:20px; } h3 { font-size:16px; } h2, h3 { line-height:1.3; letter-spacing:-.015em; }
+a { color:inherit; } :focus-visible { outline:2px solid var(--focus); outline-offset:2px; }
+.wrap { max-width:1208px; margin:0 auto; padding:0 24px; } .grow { flex:1; } .soft { color:var(--soft); font-size:14px; }
+.sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; } .narrow { display:none; }
+.icon { width:16px; height:16px; flex:none; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+
+/* Controls */
+button, select, input, textarea, a.btn { min-height:36px; padding:0 14px; border:1px solid var(--line-strong); border-radius:10px; background:var(--panel); color:inherit; font:inherit; font-size:14px; }
+input, select, textarea { border-color:var(--field); } select { padding-right:6px; } textarea { display:block; width:100%; padding:10px 14px; line-height:1.5; }
+button, a.btn { display:inline-flex; align-items:center; justify-content:center; gap:7px; font-weight:500; white-space:nowrap; text-decoration:none; cursor:pointer; }
+button:hover, a.btn:hover { border-color:var(--field); } button:disabled { opacity:.55; cursor:default; }
+.primary, a.btn.primary { border-color:var(--accent); background:var(--accent); color:var(--accent-ink); }
+.primary:hover, a.btn.primary:hover { border-color:var(--accent-hover); background:var(--accent-hover); }
+.quiet { padding:0 10px; border-color:transparent; background:none; color:var(--soft); }
+.quiet:hover { border-color:transparent; background:color-mix(in srgb, var(--ink) 7%, transparent); color:var(--ink); }
+input[type=checkbox] { flex:none; width:18px; height:18px; min-height:0; margin:0; accent-color:var(--accent); }
+input[type=range] { width:100%; min-height:0; margin:0; padding:0; accent-color:var(--accent); }
+.link { display:inline-flex; align-items:center; gap:4px; color:var(--soft); font-size:14px; } .link:hover { color:var(--accent); } .link .icon, .btn .icon { width:13px; height:13px; }
+.count { display:inline-grid; place-items:center; min-width:20px; height:20px; padding:0 6px; border-radius:999px; background:var(--line); color:var(--ink); font-size:13px; font-weight:600; }
+.count.hot { background:var(--accent); color:var(--accent-ink); }
+.tag { padding:1px 8px; border-radius:6px; background:var(--line); color:var(--ink); font-size:13px; font-weight:500; } .tag.warn { background:var(--warn-bg); color:var(--warn); }
+
+/* Header */
+header { position:sticky; top:0; z-index:30; border-bottom:1px solid var(--line); background:var(--panel); }
+.bar { display:flex; align-items:center; gap:10px; height:60px; }
+.brand { display:flex; align-items:center; gap:9px; font-size:16px; font-weight:700; letter-spacing:-.01em; white-space:nowrap; } .brand svg { flex:none; width:26px; height:26px; }
+#tabs { display:flex; gap:2px; margin-left:14px; } #tabs button { padding:0 12px; border:0; background:none; color:var(--soft); } #tabs button:hover { color:var(--ink); }
+#tabs button[aria-current=true] { background:var(--tint); color:var(--accent); font-weight:600; } .tab-short { display:none; }
+#fetched { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:13px; } #theme { flex:none; width:36px; padding:0; } #theme svg { width:18px; height:18px; }
+
+/* The band is the one loud part of the page, as on the public site's other pages. It holds the search or, on the other tabs, the title. */
+.band { --focus:#fff; padding:18px 0; background:var(--band); color:#fff; }
+#head h2, .headline { font-size:clamp(25px, 2.5vw, 32px); font-weight:700; line-height:1.12; letter-spacing:-.025em; text-wrap:balance; }
+#head p { max-width:78ch; margin-top:8px; color:var(--band-soft); text-wrap:pretty; }
+.panel { --focus:var(--accent); border-radius:14px; background:var(--panel); color:var(--ink); }
+.ask { display:flex; align-items:center; gap:8px; padding:7px 8px; } .field { position:relative; flex:1; min-width:0; }
+.field > .icon { position:absolute; top:12px; left:13px; width:20px; height:20px; color:var(--soft); pointer-events:none; }
+#search { width:100%; min-height:44px; padding:0 44px; border:0; background:none; font-size:16px; outline-offset:0; }
+#search::placeholder { color:var(--soft); opacity:1; } #search::-webkit-search-cancel-button { display:none; }
+#clear { position:absolute; top:0; right:0; width:44px; min-height:44px; padding:0; } #clear:not([hidden]) + kbd { display:none; }
+kbd { position:absolute; top:11px; right:12px; padding:0 8px; border:1px solid var(--line-strong); border-radius:6px; color:var(--soft); font:inherit; font-size:13px; line-height:20px; pointer-events:none; }
+.track { display:flex; gap:2px; padding:3px; border-radius:11px; background:var(--bg); } .legend > .track { background:var(--line); } .track b { color:var(--soft); font-weight:500; }
+.track button { min-height:38px; border-color:transparent; border-radius:8px; background:none; color:var(--soft); } .track button:hover { color:var(--ink); }
+.track button[aria-pressed=true] { border-color:var(--line-strong); background:var(--panel); color:var(--ink); font-weight:600; }
+
+/* Filters. Each shows its current value, and opens a menu or, for Posted, the browser's own list. */
+.cell { position:relative; display:block; min-width:0; } .cell > summary, .cell.choose { padding:var(--y) 40px var(--y) var(--x); } .cell > * { outline-offset:-2px; }
+.name { display:block; color:var(--soft); font-size:13px; line-height:18px; } .val { display:block; overflow:hidden; height:21px; text-overflow:ellipsis; white-space:nowrap; font-size:14px; font-weight:500; }
+.on .val, .cell.on > select { color:var(--accent); font-weight:600; }
+.cell > summary::after, .cell.choose::after { content:""; position:absolute; top:calc(var(--y) + 14px); right:18px; width:7px; height:7px; border:solid var(--soft); border-width:0 1.6px 1.6px 0; transform:rotate(45deg); pointer-events:none; }
+.cell[open] > summary::after { transform:translateY(4px) rotate(-135deg); } .cell.choose { min-height:calc(var(--y) * 2 + 39px); } .cell option { background:var(--panel); color:var(--ink); font-weight:400; }
+.cell > select { position:absolute; inset:0; width:100%; height:100%; padding:calc(var(--y) + 18px) 40px var(--y) var(--x); border:0; border-radius:inherit; background:none; appearance:none; font-weight:500; cursor:pointer; }
+.menu { display:grid; gap:14px; } .menu > label:not(.check) { display:grid; gap:6px; font-size:14px; font-weight:500; } .menu select { width:100%; } fieldset { min-width:0; margin:0; padding:0; border:0; }
+.check { display:flex; gap:10px; align-items:center; min-height:32px; font-size:14px; line-height:1.35; cursor:pointer; } .subhead { font-size:14px; font-weight:600; }
+.pay-row { display:flex; gap:10px; align-items:center; } .pay-row input { width:110px; }
+
+/* Results */
+.results { padding-top:16px; padding-bottom:72px; } #view { display:grid; gap:12px; align-content:start; } #view > button { justify-self:start; }
+#chips { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:12px; } #chips:empty { display:none; } .chip .icon { width:14px; height:14px; }
+.chip { padding:0 10px 0 14px; border-color:color-mix(in srgb, var(--accent) 40%, transparent); border-radius:999px; background:var(--tint); color:var(--accent); } .chip:hover { border-color:var(--accent); }
+.summary { display:flex; align-items:center; gap:18px; } .totals { display:flex; flex:1; flex-wrap:wrap; align-items:baseline; gap:0 18px; }
+.stats { display:flex; flex-wrap:wrap; gap:0 18px; color:var(--soft); font-size:14px; } .stats b { color:var(--ink); font-weight:600; }
+.mark { display:inline-block; width:2px; height:11px; margin-right:7px; border-radius:1px; background:var(--ink); }
+.section { margin-top:20px; } h2.section, .section > summary { display:flex; align-items:center; gap:8px; } .section + .soft { margin-top:-8px; } .section > summary { margin-bottom:12px; }
+summary { cursor:pointer; } :is(.cell, .section, .help) > summary { list-style:none; } :is(.cell, .section, .help) > summary::-webkit-details-marker { display:none; }
+[open] > summary > .down, [aria-expanded=true] > .down { transform:rotate(180deg); }
+.jumps { display:flex; flex-wrap:wrap; gap:8px; } .jumps b { color:var(--soft); font-weight:500; }
+.jumps button { min-height:38px; border-color:var(--line); border-radius:999px; } .jumps button:hover { border-color:var(--accent); color:var(--accent); }
+
+/* Job rows */
+.list { overflow:clip; border:1px solid var(--line); border-radius:14px; background:var(--panel); }
+.job, .mail { display:grid; gap:0 20px; align-items:start; padding:12px 20px; border-top:1px solid var(--line); } .job:first-child, .mail:first-child { border-top:0; } .job:hover { background:var(--raised); }
+.logo { --h:150; display:inline-grid; place-items:center; flex:none; overflow:hidden; width:40px; height:40px; border-radius:10px; font-size:16px; font-weight:700;
+  background:light-dark(hsl(var(--h) 55% 93%), hsl(var(--h) 30% 18%)); color:light-dark(hsl(var(--h) 45% 30%), hsl(var(--h) 60% 78%)); }
+.logo.sm { width:28px; height:28px; border-radius:7px; font-size:13px; } .logo.img { padding:4px; border:1px solid var(--line); background:#fff; } .logo.sm.img { padding:2px; } .logo img { width:100%; height:100%; object-fit:contain; }
+.job-title { font-weight:600; line-height:22px; letter-spacing:normal; overflow-wrap:anywhere; } .job-title a { text-decoration:none; } .job-title a:hover { color:var(--accent); text-decoration:underline; }
+.meta, .when { display:flex; flex-wrap:wrap; align-items:center; gap:0 14px; min-width:0; color:var(--soft); font-size:14px; } .when { gap:0 5px; } .company { color:var(--ink); font-weight:500; }
+.amount { color:var(--accent); font-weight:700; line-height:22px; font-variant-numeric:tabular-nums; } .amount.none { color:var(--soft); font-size:14px; font-weight:500; }
+.per { color:var(--soft); font-size:13px; font-variant-numeric:tabular-nums; }
+/* The job's pay range on a scale shared by the whole list, with a line at the list's median */
+.scale { position:relative; display:block; height:10px; margin-top:4px; background:linear-gradient(var(--line-strong) 0 0) center / 100% 1px no-repeat; }
+.scale i { position:absolute; top:3px; min-width:4px; height:4px; border-radius:2px; background:var(--bar); } .scale b { position:absolute; top:0; width:2px; height:10px; margin-left:-1px; border-radius:1px; background:var(--ink); }
+.picked { border-color:color-mix(in srgb, var(--accent) 40%, transparent); background:var(--tint); color:var(--accent); font-weight:600; } .picked:disabled { opacity:1; } .picked .bookmark { fill:currentColor; }
+.picked:not(:disabled, .fresh):is(:hover, :focus-visible) { border-color:currentColor; background:var(--warn-bg); color:var(--warn); }
+.undo, .picked:not(:disabled, .fresh):is(:hover, :focus-visible) .done { display:none; } .picked:not(:disabled, .fresh):is(:hover, :focus-visible) .undo { display:inline; }
+.acts { display:flex; } .note { margin-top:6px; padding:8px 12px; border-radius:8px; background:var(--bg); font-size:14px; white-space:pre-wrap; overflow-wrap:anywhere; }
+.editor, .extras, .description { margin-top:14px; } .actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:12px; } .actions .link { min-height:36px; margin-left:6px; }
+.description { max-width:72ch; font-size:14px; line-height:1.6; overflow-wrap:anywhere; } .description h4 { margin:18px 0 4px; } .description p { margin-bottom:8px; }
+.description ul { margin:0 0 10px; padding-left:20px; } .description li { margin-bottom:3px; } .description > :first-child { margin-top:0; }
+.mail { grid-template-columns:40px minmax(0,1fr); padding:14px 20px; } .mail .meta { gap:0 10px; } .mail select { max-width:min(420px, 100%); } .match { margin-top:4px; font-size:14px; }
+#view > .more { justify-self:center; min-height:40px; margin-top:8px; padding:0 20px; border-radius:999px; }
+
+/* Notices, empty lists and loading */
+.notice, .empty, .help { border:1px solid var(--line); border-radius:14px; background:var(--panel); font-size:14px; }
+.notice { display:flex; align-items:center; gap:8px; padding:6px 8px 6px 18px; } .notice.warn { padding:10px 18px; border-color:currentColor; background:var(--warn-bg); color:var(--warn); }
+.empty { padding:48px 24px; text-align:center; } .empty p { max-width:60ch; margin:6px auto 0; color:var(--soft); text-wrap:balance; } .empty .actions { justify-content:center; margin-top:18px; }
+.help { padding:0 18px; } .help > summary { display:flex; align-items:center; gap:8px; padding:12px 0; font-weight:500; } .help ol { max-width:90ch; margin:10px 0; padding-left:22px; } .help li { margin-bottom:6px; }
+.help p { max-width:90ch; } .help p:last-child { padding-bottom:16px; } code { padding:1px 5px; border:1px solid var(--line); border-radius:5px; background:var(--bg); font:13px ui-monospace, Consolas, monospace; }
+.loading { min-height:100vh; margin-top:48px; } .loading::before { content:""; display:block; height:640px; background:var(--line);
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1158' height='80'%3E%3Crect x='20' y='14' width='40' height='40' rx='10'/%3E%3Crect x='80' y='17' width='290' height='13' rx='6'/%3E%3Crect x='80' y='40' width='180' height='11' rx='5'/%3E%3Crect x='632' y='17' width='150' height='13' rx='6'/%3E%3C/svg%3E") 0 0 / auto 80px repeat-y; }
+
+/* Tables */
+table { width:100%; border-collapse:collapse; } th { color:var(--soft); font-size:13px; font-weight:500; white-space:nowrap; } th, td { padding:10px 20px; text-align:left; } tbody tr { border-top:1px solid var(--line); } tbody tr:hover { background:var(--raised); }
+.n { width:110px; text-align:right; font-variant-numeric:tabular-nums; } td.n { font-weight:600; } td.n + td.n { color:var(--soft); font-weight:400; } .sites td:last-child { width:1px; }
+.who { display:flex; align-items:center; justify-content:flex-start; gap:14px; min-height:28px; padding:0; border:0; background:none; font-size:16px; font-weight:600; text-align:left; white-space:normal; }
+button.who:hover { color:var(--accent); } .who small { display:block; color:var(--soft); font-size:14px; font-weight:400; }
+
+/* Message and dialog */
+#toast { --focus:#fff; position:fixed; z-index:50; left:50%; bottom:24px; transform:translateX(-50%); display:flex; gap:10px; align-items:center; width:max-content; max-width:calc(100vw - 24px); padding:8px 8px 8px 18px;
+  border-radius:12px; background:#063c2e; color:#fff; font-size:14px; box-shadow:0 0 0 1px light-dark(#0000, #ffffff2e), 0 10px 30px #0005; }
+#toast button { border-color:#ffffff66; background:none; color:inherit; } #toast button:hover { background:#ffffff1f; } #toast .x { width:36px; padding:0; border-color:transparent; }
+#toast.error { --focus:var(--warn); background:var(--warn-bg); color:var(--warn); box-shadow:0 0 0 1px var(--warn), 0 10px 30px #0005; }
+dialog { width:min(460px, 92vw); padding:24px; border:1px solid var(--line); border-radius:14px; background:var(--panel); color:inherit; box-shadow:0 20px 50px #0005; } dialog::backdrop, #filters::backdrop { background:#0009; }
+dialog form { display:grid; gap:16px; } dialog h2 + .soft { margin-top:-10px; } dialog label { display:grid; gap:6px; font-size:14px; font-weight:500; } dialog input { min-height:42px; }
+.row { display:flex; gap:8px; justify-content:flex-end; margin-top:4px; } #addError { padding:8px 12px; } #addError:empty { display:none; }
+
+@media (prefers-reduced-motion:no-preference) { .down { transition:transform .15s; } #filters:popover-open { animation:slide .2s ease-out; } @keyframes slide { from { transform:translateX(48px); opacity:0; } } }
+
+/* The filters are a row of menus under the search on wide screens, and a tray at the side on narrow ones. */
+@media (min-width:901px) {
+  #filterToggle, .tray { display:none; }
+  #filters { position:static; display:block; overflow:visible; width:auto; height:auto; margin:0; padding:0; border:0; border-top:1px solid var(--line); background:none; color:inherit; }
+  .cells { --x:18px; --y:8px; display:grid; grid-template-columns:1.25fr 1fr .9fr 1.15fr 1.05fr 1.2fr; } .cell + .cell { border-left:1px solid var(--line); } .cell:hover { background:var(--raised); }
+  .cell:first-child, .cell:first-child > summary { border-bottom-left-radius:14px; } .cell:last-child, .cell:last-child > summary { border-bottom-right-radius:14px; }
+  .menu { position:absolute; z-index:20; top:calc(100% + 8px); left:0; width:max-content; min-width:max(100%, 270px); padding:16px 18px; border:1px solid var(--line); border-radius:14px; background:var(--panel); box-shadow:0 12px 32px light-dark(#10182838, #000a); }
+  .cell:last-child .menu { right:0; left:auto; width:320px; } #role { display:grid; grid-template-columns:auto auto; gap:0 36px; }
+}
+@media (max-width:900px) {
+  #filters { inset:0 0 0 auto; width:min(400px, calc(100vw - 44px)); height:100dvh; max-height:none; margin:0; padding:0; border:0; background:var(--panel); color:var(--ink); } #filters:popover-open { display:flex; flex-direction:column; }
+  .cells { --x:20px; --y:11px; flex:1; overflow:auto; overscroll-behavior:contain; } .cell { border-bottom:1px solid var(--line); } .menu { padding:2px 20px 18px; } #role { display:grid; gap:14px; }
+  #moreDrop > summary { display:none; } #moreDrop > .menu { padding-top:18px; }
+  .tray { display:flex; align-items:center; gap:6px; padding:10px 12px 10px 20px; border-bottom:1px solid var(--line); } .tray h2 { flex:1; }
+  .tray.foot { padding:12px 20px; border:0; border-top:1px solid var(--line); } .tray.foot button { flex:1; min-height:46px; }
+  /* The name scrolls away and the tabs stay */
+  header { top:-53px; } .bar { flex-wrap:wrap; gap:0 8px; height:auto; } .brand { height:53px; } #tabs { order:1; overflow-x:auto; scrollbar-width:none; width:calc(100% + 32px); margin:0 -16px; padding:0 8px 6px; } #tabs button { outline-offset:-2px; }
+  kbd { display:none; } .wrap { padding:0 16px; } .band { padding:16px 0; } .results { padding:14px 16px 56px; } html { scroll-padding-top:60px; }
+  button, select, input, textarea, a.btn, #tabs button, .track button, .check, .jumps button, .actions .link, .companies .link, .section > summary { min-height:40px; } input, select, textarea, .val { font-size:16px; } .val { height:24px; } .cell.choose { min-height:64px; } #theme { width:40px; } #filterToggle { min-height:44px; }
+  .job-title a, .pay .link { margin-block:-10px; padding-block:10px; } th, td { padding:10px 14px; } .n { width:90px; } td:has(> .who) { padding-block:4px; } .who { min-height:40px; }
+}
+
+/* Row layouts. Wide: title, pay, shortlist button and the rest in columns. Medium: the rest goes under the pay. Phones: one column, with the shortlist button in the corner. */
+@media (min-width:1101px) {
+  .job { grid-template-columns:40px minmax(0,1fr) 218px 122px 126px; } .mine > .job { grid-template-columns:40px minmax(0,1fr) 218px 158px 226px; }
+  .pick { width:100%; margin-top:3px; } button.pick { justify-content:flex-start; padding:0 12px; } .acts { margin-top:3px; } .description, .editor { grid-column:2; } .extras { position:sticky; top:76px; grid-column:3 / -1; }
+}
+@media (max-width:1100px) { button.pick { width:44px; min-height:44px; padding:0; } .pick .label { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); } #fetched, .pick:disabled, .long, .tab-long { display:none; } .narrow, .tab-short { display:inline; } }
+@media (min-width:641px) { .job-main { display:flex; flex-wrap:wrap; gap:0 14px; min-width:0; } .job-main > .job-title, .note { flex:1 0 100%; } .amount, .per { display:block; } .extras .year { display:none; } }
+@media (min-width:641px) and (max-width:1100px) {
+  .job { grid-template-columns:40px minmax(0,1fr) 206px 44px; } .mine > .job { grid-template-columns:40px minmax(0,1fr) 206px 150px; } .job > .logo, .job-main { grid-row:1 / 3; }
+  .acts { grid-area:2 / 3 / auto / -1; margin:2px 0 0 -10px; } .description, .editor, .extras { grid-column:2 / -1; }
+}
+@media (max-width:640px) {
+  .ask { flex-wrap:wrap; padding:4px 6px 6px; } .field { flex:1 0 100%; border-bottom:1px solid var(--line); } #track { flex:1; } #track > .track { padding:0; background:none; } .track button { flex:1; padding:0 8px; } #filterToggle { padding:0 12px; }
+  #add { width:40px; padding:0; } #add > span { display:none; } #fetch { padding:0 10px; } #chips { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin:-4px -16px 8px; padding:4px 16px; }
+  .loading::before { mask-size:auto 60px; } .totals { display:block; } .stats { font-size:13px; } .stats > :not(:last-child) { display:none; } .legend { flex-wrap:wrap; gap:10px; } .legend > .track, .legend > p { flex:1 0 100%; }
+  .job { grid-template-columns:36px minmax(0,1fr) auto 44px; gap:0 12px; padding:14px 14px 4px; } .job-main { display:contents; } .logo:not(.sm) { width:36px; height:36px; } .job > .logo { grid-area:1 / 1 / 6; }
+  .job-title { grid-area:1 / 2 / auto / 4; } .meta { grid-area:2 / 2 / auto / 4; } .pay { grid-area:3 / 2 / auto / -1; margin-top:4px; } .note { grid-area:4 / 2 / auto / -1; } .per .year { display:none; }
+  .when { grid-area:5 / 2; align-self:center; font-size:13px; } .acts { grid-area:5 / 3 / auto / -1; margin-right:-10px; } button.pick { grid-area:1 / 4 / 3; margin-top:-4px; }
+  .actions .link { margin-left:0; } .editor, .description, .extras { grid-area:8 / 2 / auto / -1; margin-bottom:10px; } .description { grid-row:9; } .extras { grid-row:10; margin-top:0; }
+  /* My applications has a status menu instead of the button, so the title gets the whole width */
+  .mine .job-title, .mine .meta { grid-column-end:-1; } .mine .when { grid-area:3 / 2 / auto / -1; } .mine .pay { grid-row:4; } .mine .note { grid-row:5; }
+  select.pick { grid-area:6 / 2 / auto / -1; margin-top:8px; } .mine > .job > .acts { grid-area:7 / 2 / auto / -1; flex-wrap:wrap; margin:4px 0 0 -10px; } .mail { grid-template-columns:36px minmax(0,1fr); gap:0 12px; padding:14px; }
+  tr { display:grid; align-items:center; padding:0 14px; } th, td { padding:10px 0; } th { white-space:normal; line-height:1.3; } .n { width:auto; }
+  .companies tr { grid-template-columns:minmax(0,1fr) 46px 52px 68px; } .companies :is(td, th):nth-child(4) { text-align:right; } .companies .link .icon { display:none; }
+  .companies :is(td, th):nth-child(5) { display:none; } .companies td:nth-child(5):has(.warn) { display:block; grid-column:1 / -1; padding:0 0 10px 42px; }
+  .sites tr { grid-template-columns:minmax(0,1fr) auto; } .sites thead { display:none; } .sites tr:first-child { border-top:0; } .sites td:nth-child(2) { grid-area:2 / 1 / auto / -1; margin-top:-8px; padding:0 0 12px 42px; line-height:1.4; } .sites td:last-child { grid-area:1 / 2; width:auto; }
+}
+#fetch { display:none; }
+.headline { margin-bottom:14px; }
+.popular { display:flex; align-items:baseline; gap:18px; margin:8px 0 -4px; font-size:14px; } .popular h2 { color:var(--band-soft); font-size:14px; font-weight:400; letter-spacing:0; white-space:nowrap; }
+.popular ul { display:flex; flex-wrap:wrap; gap:0 18px; margin:0; padding:0; list-style:none; }
+.popular a { display:inline-flex; align-items:center; min-height:28px; font-weight:500; text-decoration-color:#ffffff59; text-underline-offset:4px; white-space:nowrap; } .popular a:hover { text-decoration-color:#fff; }
+.about { max-width:1208px; margin:0 auto; padding:0 24px 56px; color:var(--soft); font-size:14px; } .about::before { content:""; display:block; margin-bottom:32px; border-top:1px solid var(--line); }
+.about h2 { color:var(--ink); } .about h3 { margin:24px 0 10px; color:var(--ink); font-size:14px; } .about p { margin-top:6px; max-width:80ch; } .about nav { scroll-margin-top:8px; } .about summary { margin-top:24px; }
+.about li { margin-bottom:4px; overflow-wrap:anywhere; } .about .pills { display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0; list-style:none; } .about .pills li { margin:0; }
+.about .pills a { display:inline-flex; align-items:center; min-height:38px; padding:0 14px; border:1px solid var(--line); border-radius:999px; background:var(--panel); color:var(--ink); font-weight:500; text-decoration:none; }
+.about .pills a:hover { border-color:var(--accent); color:var(--accent); }
+@media (max-width:900px) { .headline { margin-bottom:12px; } .about { padding:0 16px 48px; } .about .pills a { min-height:40px; } .about summary { margin-top:14px; padding:10px 0; }
+  .popular { overflow-x:auto; scrollbar-width:none; margin:4px -16px -10px; padding:0 16px; } .popular h2 { position:absolute; clip-path:inset(50%); } .popular ul { flex-wrap:nowrap; } .popular a { min-height:40px; outline-offset:-2px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <h1 class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#047857"/><path d="M8 12h16v12H8zM13 12V8h6v4" fill="none" stroke="#fff" stroke-width="2.5"/></svg>SG Tech Jobs</h1>
+    <nav id="tabs" aria-label="Views"></nav>
+    <span class="grow"></span>
+    <span class="soft" id="fetched" role="status"></span>
+    <button id="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    <button id="add" aria-label="Add a job link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add<span class="long"> a job link</span></span></button>
+    <button id="fetch" class="primary">Fetch now</button>
+  </div>
+</header>
+<main id="main">
+  <div class="band"><div class="wrap">
+    <div id="head"></div>
+    <div id="finder">
+      <p class="headline">2,600+ tech and finance jobs in Singapore</p>
+      <div class="panel">
+        <div class="ask" role="search">
+          <div class="field"><label class="sr" for="search">Search job titles and companies</label><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 20l-4.2-4.2M18 11a7 7 0 1 1-14 0 7 7 0 0 1 14 0z"/></svg>
+            <input type="search" id="search" placeholder="Search job titles and companies" title="Press / to search from anywhere" autocomplete="off"><button id="clear" class="quiet" aria-label="Clear the search" hidden></button><kbd aria-hidden="true">/</kbd></div>
+          <div id="track"></div>
+          <button id="filterToggle" popovertarget="filters"></button>
+        </div>
+        <div id="filters" popover role="group" aria-label="Filters">
+          <div class="tray"><h2>Filters</h2><button id="reset" class="quiet">Reset</button><button class="quiet close" popovertarget="filters" popovertargetaction="hide" aria-label="Close filters"></button></div>
+          <div class="cells">
+            <details class="cell" id="roleDrop"><summary><span class="name">Role</span><span class="val" id="roleSummary"></span></summary><div class="menu"><fieldset id="role"><legend class="sr">Role</legend></fieldset></div></details>
+            <details class="cell" id="levelDrop"><summary><span class="name">Level</span><span class="val" id="levelSummary"></span></summary><div class="menu"><fieldset id="level"><legend class="sr">Level</legend></fieldset></div></details>
+            <details class="cell" id="payDrop"><summary><span class="name">Monthly pay</span><span class="val" id="paySummary"></span></summary>
+              <div class="menu">
+                <div class="pay-row"><input type="number" id="payNumber" min="3000" max="40000" step="100" aria-label="Monthly pay in SGD"><span class="soft" id="payYear"></span></div>
+                <input type="range" id="payRange" min="3000" max="30000" step="500" aria-label="Monthly pay slider">
+                <select id="payBasis" aria-label="How to compare pay"><option value="max">Range reaches this</option><option value="min">Range starts at this</option></select>
+                <label class="check"><input type="checkbox" id="unlisted">Include jobs with no pay listed</label>
+              </div>
+            </details>
+            <details class="cell" id="regionDrop"><summary><span class="name">Location</span><span class="val" id="regionSummary"></span></summary><div class="menu"><fieldset id="region"><legend class="sr">Location</legend></fieldset></div></details>
+            <label class="cell choose" id="postedCell"><span class="name">Posted</span><select id="posted"><option value="0">Last 6 months</option><option value="7">Last week</option><option value="30">Last month</option><option value="90">Last 3 months</option></select></label>
+            <details class="cell" id="moreDrop"><summary><span class="name">Company and source</span><span class="val" id="moreSummary"></span></summary>
+              <div class="menu">
+                <label>Company<select id="company"></select></label>
+                <label>Source<select id="source"><option value="all">All sources</option><option value="direct">Company careers sites</option><option value="mcf">MyCareersFuture</option><option value="hn">Hacker News: Who is hiring</option><option value="levels">Levels.fyi</option></select></label>
+                <label class="check"><input type="checkbox" id="noAgency">Hide recruitment agencies</label>
+              </div>
+            </details>
+          </div>
+          <div class="tray foot"><button id="done" class="primary" popovertarget="filters" popovertargetaction="hide">Show jobs</button></div>
+        </div>
+      </div>
+      <div class="popular" role="navigation" aria-labelledby="popularTitle"><h2 id="popularTitle">Popular searches</h2><ul><li><a href="software-engineer-jobs-singapore/">Software engineer</a></li><li><a href="ai-machine-learning-jobs-singapore/">AI and machine learning</a></li><li><a href="cybersecurity-jobs-singapore/">Cybersecurity</a></li><li><a href="accounting-jobs-singapore/">Accounting</a></li><li><a href="govtech-jobs-singapore/">GovTech</a></li><li><a href="google-jobs-singapore/">Google</a></li><li><a href="#browse">See all</a></li></ul></div>
+    </div>
+  </div></div>
+  <div class="wrap results">
+    <div id="chips" role="group" aria-label="Filters you changed"></div>
+    <section id="view" aria-live="off"><div class="list loading" role="status"><span class="sr">Loading jobs…</span></div></section>
+  </div>
+</main>
+<footer class="about"><h2>Singapore tech and finance jobs</h2><p>2,600+ tech and finance jobs in Singapore, with pay where it is listed. From employers&#x27; careers sites, MyCareersFuture, Hacker News and Levels.fyi. Free, no account.</p><nav id="browse" aria-label="All job pages"><h3>Jobs by type</h3><ul class="pills"><li><a href="software-engineer-jobs-singapore/">Software engineer jobs</a></li><li><a href="ai-machine-learning-jobs-singapore/">AI and machine learning jobs</a></li><li><a href="forward-deployed-engineer-jobs-singapore/">Forward deployed engineer jobs</a></li><li><a href="solutions-architect-jobs-singapore/">Solutions architect jobs</a></li><li><a href="full-stack-developer-jobs-singapore/">Full stack developer jobs</a></li><li><a href="backend-developer-jobs-singapore/">Backend developer jobs</a></li><li><a href="java-developer-jobs-singapore/">Java developer jobs</a></li><li><a href="cybersecurity-jobs-singapore/">Cybersecurity jobs</a></li><li><a href="devops-sre-jobs-singapore/">DevOps and SRE jobs</a></li><li><a href="data-scientist-jobs-singapore/">Data scientist jobs</a></li><li><a href="accounting-jobs-singapore/">Accounting jobs</a></li><li><a href="audit-risk-compliance-jobs-singapore/">Audit, risk and compliance jobs</a></li><li><a href="tax-jobs-singapore/">Tax jobs</a></li><li><a href="treasury-jobs-singapore/">Treasury jobs</a></li><li><a href="fpa-jobs-singapore/">FP&amp;A and business finance jobs</a></li><li><a href="finance-manager-jobs-singapore/">Finance manager jobs</a></li><li><a href="investment-banking-jobs-singapore/">Investment and banking jobs</a></li><li><a href="internships-graduate-jobs-singapore/">Internships and graduate jobs</a></li></ul><h3>Jobs by employer</h3><ul class="pills"><li><a href="govtech-jobs-singapore/">GovTech jobs</a></li><li><a href="bytedance-jobs-singapore/">ByteDance jobs</a></li><li><a href="tiktok-jobs-singapore/">TikTok jobs</a></li><li><a href="binance-jobs-singapore/">Binance jobs</a></li><li><a href="citi-jobs-singapore/">Citi jobs</a></li><li><a href="airwallex-jobs-singapore/">Airwallex jobs</a></li><li><a href="google-jobs-singapore/">Google jobs</a></li><li><a href="okx-jobs-singapore/">OKX jobs</a></li><li><a href="apple-jobs-singapore/">Apple jobs</a></li><li><a href="grab-jobs-singapore/">Grab jobs</a></li><li><a href="amazon-jobs-singapore/">Amazon jobs</a></li><li><a href="paypal-jobs-singapore/">PayPal jobs</a></li><li><a href="motional-jobs-singapore/">Motional jobs</a></li><li><a href="wise-jobs-singapore/">Wise jobs</a></li><li><a href="gic-jobs-singapore/">GIC jobs</a></li></ul></nav><details><summary>Latest 50 jobs</summary><ul><li><a href="https://www.mycareersfuture.gov.sg/job/banking-finance/ai-solution-architect-kairos-global-search-284243860a7e93b24daca448e9ac1756" target="_blank" rel="noopener noreferrer">AI Solution Architect</a> at Kairos Global Search</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/accountant-cicicoco-interior-cf3161dcb40a05fbf4f09fe7b05bc7b6" target="_blank" rel="noopener noreferrer">ACCOUNTANT</a> at Cicicoco Interior</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/accountant-innocore-engineering-16aec932df83f17b2a35379b91a5b6df" target="_blank" rel="noopener noreferrer">ACCOUNTANT</a> at Innocore Engineering</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/senior-accountant-regional-entities-recruit-express-abdcf950a856e632c642dd374e7b1961" target="_blank" rel="noopener noreferrer">Senior Accountant (Contract to Permanent, up to 7K), Regional Entities</a> at Recruit Express</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/senior-accountant-%E2%80%93-regional-ascension-advisory-4e1b9a3cddbd4ab7294a2f32e350a864" target="_blank" rel="noopener noreferrer">Senior Accountant – Regional (MNC / 5 Days / Up to $7,200 / Performance Bonus / Great World City)</a> at Ascension Advisory</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/senior-accountant-nasdaq-listed-digital-asset-group-dadaconsultants-f7c185d5dfd4a80b00e793bd36046d9d" target="_blank" rel="noopener noreferrer">Senior Accountant (US GAAP &amp; SEC) | Nasdaq-listed Digital Asset Group</a> at Dadaconsultants</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/assistant-finance-manager-njh-recruit-express-7c51ab5b9877aa59f0aca4ec098a6f2a" target="_blank" rel="noopener noreferrer">Assistant Finance Manager (Hospitality / Hotel) #NJH</a> at Recruit Express</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/treasury-executive-%E2%80%93-leading-global-oil-gas-firm-people-profilers-692b5df735e5e352678baaa183628458" target="_blank" rel="noopener noreferrer">TREASURY EXECUTIVE – LEADING GLOBAL OIL &amp; GAS FIRM</a> at People Profilers</li><li><a href="https://job-boards.eu.greenhouse.io/binance/jobs/5090110101" target="_blank" rel="noopener noreferrer">Risk Analyst, pKYC</a> at Binance</li><li><a href="https://www.levels.fyi/jobs?jobId=0ed8dqzc8gvmv&amp;utm_source=levels_mcp&amp;utm_medium=ai_assistant&amp;utm_campaign=jobs" target="_blank" rel="noopener noreferrer">Forward Deployed Engineer</a> at VAST Data</li><li><a href="https://www.levels.fyi/jobs?jobId=1sgnlh7b83jlm&amp;utm_source=levels_mcp&amp;utm_medium=ai_assistant&amp;utm_campaign=jobs" target="_blank" rel="noopener noreferrer">Customer Support Engineer- Singapore</a> at VAST Data</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/tax-accountant-recruit-expert-9d7feb0a5a3d3c6abe660f8dc873c215" target="_blank" rel="noopener noreferrer">Tax Accountant (MSI-AIS/GTP, Shipping)</a> at Recruit Expert</li><li><a href="https://www.mycareersfuture.gov.sg/job/information-technology/staff-software-engineer-jj-consulting-services-134796b759f9ba7dc8cac946de3822f6" target="_blank" rel="noopener noreferrer">Staff Software Engineer</a> at Jj Consulting Services</li><li><a href="https://www.mycareersfuture.gov.sg/job/design/senior-java-engineer-maipro-asia-099dcf3514db17cd6e869173d0bb44df" target="_blank" rel="noopener noreferrer">Senior Java Engineer</a> at Maipro  Asia</li><li><a href="https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-persol-singapore-b03517ced178ef5442bdc92d366130b4" target="_blank" rel="noopener noreferrer">Senior Software Engineer (React/ Java/ Gitlab CI/CD/ AI coding)</a> at Persol Singapore</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/manager-financial-planning-analysis-hdc1-recruit-express-a52828640d3f9e15190c293b466f0fa8" target="_blank" rel="noopener noreferrer">Manager, Financial Planning and Analysis (Asia Pacific, Budgeting, Profitability Analysis, Professional Services) #HDC1</a> at Recruit Express</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/accountant-hdc1-recruit-express-1373a18b114181960050180e35718ece" target="_blank" rel="noopener noreferrer">Accountant (Full Set of Accounts, US GAAP, GST Submission, Life Sciences) #HDC1</a> at Recruit Express</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/accounting-officer-mister-carpenter-47718707ca7663c17e0eeff122626ab4" target="_blank" rel="noopener noreferrer">ACCOUNTING OFFICER</a> at Mister Carpenter</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/assistant-finance-manager-people-profilers-6915afadca9ccd389692f2eac77db5fe" target="_blank" rel="noopener noreferrer">Assistant Finance Manager</a> at People Profilers</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/finance-manager-recruit-fast-c0f1b9bd6627f931d067cb86f4505b2e" target="_blank" rel="noopener noreferrer">Finance Manager (F&amp;B/West/8k/5 days)</a> at Recruit Fast</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/accountant-buddhist-tzu-chi-charity-4e0de4da6d94fc9c8364eae5ff261cc5" target="_blank" rel="noopener noreferrer">Accountant</a> at Buddhist Tzu Chi Charity (Singapore)</li><li><a href="https://www.mycareersfuture.gov.sg/job/manufacturing/accountant-superior-multi-packaging-d31a44cfc4f134b8fb3686c6aa813292" target="_blank" rel="noopener noreferrer">Accountant</a> at Superior Multi-Packaging</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/group-accounts-financial-controls-eatz-group-3b5afeb18279f707aec2fdade3ea453f" target="_blank" rel="noopener noreferrer">Group Accounts &amp; Financial Controls</a> at Eatz Group</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/senior-accounts-executive-nexcore-consulting-b6d7f53b32734f54d8c42ab36b23c141" target="_blank" rel="noopener noreferrer">Senior Accounts Executive (Accounting &amp; Tax)</a> at Nexcore Consulting</li><li><a href="https://www.levels.fyi/jobs?jobId=25ghgcz0dt8d8&amp;utm_source=levels_mcp&amp;utm_medium=ai_assistant&amp;utm_campaign=jobs" target="_blank" rel="noopener noreferrer">Crypto Trader</a> at DRW</li><li><a href="https://www.google.com/about/careers/applications/jobs/results/120642828127609542" target="_blank" rel="noopener noreferrer">Forward Deployed Engineering Manager, Applied AI, Google Cloud</a> at Google</li><li><a href="https://jobs.smartrecruiters.com/Wise/744000169508359" target="_blank" rel="noopener noreferrer">Internal Audit Manager (Fincrime)</a> at Wise</li><li><a href="https://jobs.ashbyhq.com/mistral.ai/5ce95c64-845f-4d9c-ae8e-488c94654663" target="_blank" rel="noopener noreferrer">Infrastructure Solution Architect, Singapore</a> at Mistral</li><li><a href="https://www.levels.fyi/jobs?jobId=0eve9sqjs3xsm&amp;utm_source=levels_mcp&amp;utm_medium=ai_assistant&amp;utm_campaign=jobs" target="_blank" rel="noopener noreferrer">Customer Delivery Architect, Customer Experience - Networking, Security &amp; AI Infrastructure</a> at Cisco</li><li><a href="https://jobs.apple.com/en-sg/details/200703379/full-stack-java-engineer" target="_blank" rel="noopener noreferrer">Full Stack Java Engineer</a> at Apple</li><li><a href="https://www.google.com/about/careers/applications/jobs/results/72695325063553734" target="_blank" rel="noopener noreferrer">Senior Software Engineer, Google Pay, Growth and Communications</a> at Google</li><li><a href="https://www.levels.fyi/jobs?jobId=095x0pihsnk7w&amp;utm_source=levels_mcp&amp;utm_medium=ai_assistant&amp;utm_campaign=jobs" target="_blank" rel="noopener noreferrer">AI Application Engineer</a> at Cognizant</li><li><a href="https://www.levels.fyi/jobs?jobId=0sttp77da1tx6&amp;utm_source=levels_mcp&amp;utm_medium=ai_assistant&amp;utm_campaign=jobs" target="_blank" rel="noopener noreferrer">Audio AI Research Scientist / Specialist</a> at Reolink</li><li><a href="https://careers.ibm.com/careers/JobDetail?jobId=145670" target="_blank" rel="noopener noreferrer">Senior Solutions Engineer (HashiCorp)</a> at IBM (HashiCorp)</li><li><a href="https://www.mycareersfuture.gov.sg/job/engineering/senior-backend-engineer-virtuos-holdings-c42ca3bdeb58618fd70f2949a365b594" target="_blank" rel="noopener noreferrer">Senior Backend Engineer</a> at Virtuos Holdings</li><li><a href="https://www.mycareersfuture.gov.sg/job/banking-finance/finance-manager-assistant-finance-manager-cluster-ssg-hotels-4802c1697b4357bc97021931a04a5207" target="_blank" rel="noopener noreferrer">Finance Manager / Assistant Finance Manager - Cluster (Hotels)</a> at Ssg Hotels</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/finance-manager-cluster-ssg-hotels-bc89f375001d88f8ef693e163e0a16a7" target="_blank" rel="noopener noreferrer">Finance Manager - Cluster (Hotels)</a> at Ssg Hotels</li><li><a href="https://www.mycareersfuture.gov.sg/job/banking-finance/finance-manager-assistant-finance-manager-cluster-murray-ae7b078101680c714cf938647f623c30" target="_blank" rel="noopener noreferrer">Finance Manager / Assistant Finance Manager - Cluster (Hotels)</a> at Murray</li><li><a href="https://www.mycareersfuture.gov.sg/job/banking-finance/deputy-manager-operational-risk-transaction-monitoring-greenlane-c46d6ef5e2c11ad500df575c697b672e" target="_blank" rel="noopener noreferrer">Deputy Manager, Operational Risk &amp; Transaction Monitoring (AML/Financial Crime)</a> at Greenlane</li><li><a href="https://www.mycareersfuture.gov.sg/job/risk-management/market-risk-executive-awsvb-perm-greenlane-65a1347cd2eb7d954d67a224b43e6979" target="_blank" rel="noopener noreferrer">Market Risk Executive (Oil &amp; Energy Trading) | AWS+VB | Perm</a> at Greenlane</li><li><a href="https://www.mycareersfuture.gov.sg/job/consulting/senior-executive-legal-compliance-third-party-consulting-82130d9f9ee284064d0657949ad69bc6" target="_blank" rel="noopener noreferrer">Senior Executive, Legal &amp; Compliance</a> at Third Party Consulting</li><li><a href="https://www.mycareersfuture.gov.sg/job/information-technology/software-engineer-4-years-experience-websparks-1252118e530255abdbff24c8b5983582" target="_blank" rel="noopener noreferrer">Software Engineer with 4 years experience (Gov)</a> at Websparks</li><li><a href="https://www.mycareersfuture.gov.sg/job/accounting/finance-credit-analyst-good-job-creations-df71d1f4428d2027c0e422c45b62e675" target="_blank" rel="noopener noreferrer">Finance &amp; Credit Analyst (Up to $7,000 + AWS + VB/ Central)</a> at Good Job Creations (Singapore)</li><li><a href="https://redhat.wd5.myworkdayjobs.com/Jobs/job/Singapore/Senior-Specialist-Solution-Architect---Openshift_R-058062-1" target="_blank" rel="noopener noreferrer">Senior Specialist Solution Architect - Openshift</a> at Red Hat</li><li><a href="https://www.mycareersfuture.gov.sg/job/information-technology/software-engineer-internet-sharing-8cb7a09b964b7eb088f7c86191d10cf2" target="_blank" rel="noopener noreferrer">Software Engineer (Backend-focused)</a> at Internet Sharing</li><li><a href="https://www.mycareersfuture.gov.sg/job/information-technology/software-engineer-internet-sharing-1ab3769deac7081e7a05a15e56b90284" target="_blank" rel="noopener noreferrer">Software Engineer (QA)</a> at Internet Sharing</li><li><a href="https://www.mycareersfuture.gov.sg/job/information-technology/261013854-senior-software-engineer-vice-president-citibank-na-a96c0b3ab5f66d64ecb5a46abf160fc9" target="_blank" rel="noopener noreferrer">261013854 Senior Software Engineer (Equities Market Making) - Vice President</a> at Citi</li><li><a href="https://www.mycareersfuture.gov.sg/job/information-technology/full-stack-engineer-scientec-consulting-6ebc27157acfcfed255fde8a666f21d0" target="_blank" rel="noopener noreferrer">Full Stack Engineer</a> at Scientec Consulting</li><li><a href="https://www.mycareersfuture.gov.sg/job/information-technology/frontend-software-engineer-tiktok-live-singapore-tiktok-global-live-tiktok-f9c717fb292fdd1209fbea58f5cb1681" target="_blank" rel="noopener noreferrer">Frontend Software Engineer (Payment) - TikTok Live - Singapore - TikTok Global Live</a> at TikTok</li><li><a href="https://www.mycareersfuture.gov.sg/job/information-technology/fullstack-software-engineer-graduate-2027-start-tiktok-b53f45aab0ea6c5dfa91b24e4735dac5" target="_blank" rel="noopener noreferrer">FullStack Software Engineer Graduate, (TikTok Client — AI-Powered Audio &amp; Video Creation) - 2027 Start</a> at TikTok</li></ul></details></footer>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="addDialog" aria-labelledby="addTitle">
+  <form id="addForm">
+    <h2 id="addTitle">Add a job link</h2>
+    <p class="soft">Paste a job you found on LinkedIn or anywhere else. It goes straight to your shortlist.</p>
+    <label>Link<input type="url" name="url" required placeholder="https://"></label>
+    <label>Company<input type="text" name="company" required maxlength="200"></label>
+    <label>Job title<input type="text" name="title" required maxlength="300"></label>
+    <span id="addError" class="tag warn" role="alert"></span>
+    <div class="row"><button type="button" id="addCancel">Cancel</button><button class="primary">Add to shortlist</button></div>
+  </form>
+</dialog>
+<script>
+// Public site: the page's /api calls are answered from jobs.json and the visitor's own localStorage. No server, no account.
+window.PUBLIC = true;
+(() => {
+  const KEY = "sgtj.mine";  // { jobs: { id: { status, notes, status_at, job: copy of the listing } }, added: [job, ...] }
+  const read = () => { try { return { jobs: {}, added: [], ...JSON.parse(localStorage.getItem(KEY) || "{}") }; } catch { return { jobs: {}, added: [] }; } };
+  const write = mine => localStorage.setItem(KEY, JSON.stringify(mine));
+  const reply = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } });
+  const tracked = saved => Boolean(saved.status) && saved.status !== "new" && saved.status !== "hidden";
+  let listings = null;
+  const realFetch = window.fetch.bind(window);
+
+  window.fetch = async (path, options = {}) => {
+    if (typeof path !== "string" || !path.startsWith("/api/")) return realFetch(path, options);
+    const body = options.body ? JSON.parse(options.body) : null, mine = read();
+    if (path === "/api/jobs") {
+      listings ??= await realFetch("jobs.json", { cache: "no-cache" }).then(response => response.json());
+      // A copy of each job you track is kept, so it stays under My applications after it leaves the list.
+      const listed = new Map(listings.jobs.map(job => [job.id, job]));
+      const kept = Object.entries(mine.jobs).filter(([, saved]) => tracked(saved));
+      for (const [id, saved] of kept) if (listed.has(id)) saved.job = listed.get(id);
+      if (kept.length) write(mine);
+      const gone = kept.filter(([id, saved]) => !listed.has(id) && saved.job).map(([, saved]) => ({ ...saved.job, closed: 1 }));
+      const jobs = [...listings.jobs, ...gone, ...mine.added].map(job => {
+        const { job: copy, ...state } = mine.jobs[job.id] || {};
+        return { ...job, ...state };
+      });
+      return reply({ ...listings, jobs, fetching: false, progress: null, mails: [], gmail: false, logos: Object.keys(listings.logo_files) });
+    }
+    if (path === "/api/job" && body) {
+      const saved = mine.jobs[body.id] || {};
+      if (body.status && body.status !== saved.status) saved.status_at = "status_at" in body ? body.status_at : new Date().toISOString();
+      if (body.status) saved.status = body.status;
+      if (typeof body.notes === "string") saved.notes = body.notes;
+      const listing = listings?.jobs.find(job => job.id === body.id);
+      if (listing && tracked(saved)) saved.job = listing;
+      mine.jobs[body.id] = saved; write(mine);
+      return reply({ ok: true });
+    }
+    if (path.startsWith("/api/job?id=")) {  // only a preview is published; the full description stays on the employer's site
+      const id = decodeURIComponent(path.slice("/api/job?id=".length));
+      const preview = (listings?.jobs.find(job => job.id === id) || mine.jobs[id]?.job)?.preview;
+      return reply({ description: preview ? preview + "\n\nThis is a preview. Open the posting for the full description." : "" });
+    }
+    if (path === "/api/add" && body) {
+      const url = String(body.url || "").trim();
+      if (!/^https?:\/\//.test(url)) return reply({ error: "Enter a link starting with https://" }, 400);
+      const id = "added:" + url, now = new Date().toISOString();
+      mine.added = mine.added.filter(job => job.id !== id).concat([{ id, source: "manual", company: String(body.company).slice(0, 200), title: String(body.title).slice(0, 300),
+        url, location: "", region: "singapore", role: null, level: null, posted: now, salary_min: null, salary_max: null, agency: 0, team: "",
+        salary_from_mcf: 0, first_seen: now, view_only: 0, closed: 0, status: "new", notes: "", status_at: null }]);
+      mine.jobs[id] = { ...(mine.jobs[id] || {}), status: "shortlisted", status_at: now };
+      write(mine);
+      return reply({ matched: false });
+    }
+    return reply({ error: "Not available on the public site" }, 400);
+  };
+})();
+
+
+const LABELS = {
+  region: { singapore: "Singapore", global: "Remote, global or APAC", restricted: "Remote, tied to a country" },
+  role: { software: "Software and backend", ai: "AI and machine learning", fde: "Forward deployed", architect: "Solutions architect", other: "Other tech (data, security, mobile…)",
+    fpa: "Business finance and FP&A", analysis: "Financial analysis and strategy", accounting: "Accounting and reporting", general: "Finance managers and generalists",
+    treasury: "Treasury", risk: "Audit, risk and compliance", tax: "Tax", investment: "Investment and banking", finsys: "Finance systems" },
+  level: { mid: "Mid", senior: "Senior", lead: "Lead, staff, principal", manager: "Manager", junior: "Intern, graduate, junior" },
+  status: { new: "New", shortlisted: "Shortlisted", ready: "Ready to confirm", applied: "Applied", rejected: "Rejected", hidden: "Hidden" },
+  mail: { rejected: "Rejection", offer: "Offer", interview: "Interview or next step", applied: "Application received", update: "Update" },
+};
+const SHORT = {  // for the filter summaries and chips, where space is tight
+  region: { singapore: "Singapore", global: "Remote", restricted: "Remote (one country)" },
+  role: { software: "Software", ai: "AI/ML", fde: "Forward deployed", architect: "Architect", other: "Other tech",
+    fpa: "FP&A", analysis: "Analysis", accounting: "Accounting", general: "General finance", treasury: "Treasury", risk: "Audit/risk", tax: "Tax", investment: "Investment", finsys: "Finance systems" },
+  level: { mid: "Mid", senior: "Senior", lead: "Lead/staff", manager: "Manager", junior: "Junior" },
+};
+const TRACKS = { tech: ["software", "ai", "fde", "architect", "other"], finance: ["fpa", "analysis", "accounting", "general", "treasury", "risk", "tax", "investment", "finsys"] };
+const TRACK_NAMES = { tech: "Tech", finance: "Finance" };
+const PRESETS = { tech: ["software", "ai", "fde", "architect"], finance: TRACKS.finance };  // what the Tech and Finance buttons tick
+const trackOf = roles => Object.keys(TRACKS).find(key => roles.length && roles.every(role => TRACKS[key].includes(role))) || null;
+const ANY_PAY = 3000;  // the bottom of the pay filter, meaning any pay
+const DEFAULTS = { search: "", pay: null, payBasis: "max", unlisted: true, company: "", source: "all", posted: 0, region: ["singapore", "global"],
+  role: PRESETS.tech, level: Object.keys(LABELS.level), noAgency: false, sort: "newest" };
+const TABS = { jobs: "Jobs", mine: "My applications", companies: "Companies", sites: "Other job sites" };
+const TABS_SHORT = { jobs: "Jobs", mine: "Applications", companies: "Companies", sites: "Sites" };  // for narrow screens
+const SOURCE_NAMES = { mcf: "MyCareersFuture", hn: "Hacker News", levels: "Levels.fyi" };
+const VIA = {  // job boards, as opposed to the company's own site; named after the date on each job
+  mcf: "Found on MyCareersFuture. The pay range is the one the employer posted there.",
+  hn: "Found in Hacker News' monthly “Who is hiring?” thread.",
+  levels: "Found on Levels.fyi. Its pay range is Levels.fyi's figure, converted from USD.",
+};
+const PAGE = 100;
+const DOWN = "Couldn't load the jobs. Check your connection, then reload this page.";
+const ICONS = { bookmark: "M6.5 4h11v16l-5.5-4-5.5 4z", down: "m6 9.5 6 6 6-6", out: "M8 16l8.5-8.5M9.5 7H17v7.5", close: "M6.5 6.5l11 11M17.5 6.5l-11 11", sliders: "M4 8h9M19 8h1M4 16h1M11 16h9M16 5.5v5M8 13.5v5" };
+const $ = id => document.getElementById(id);
+let data = { jobs: [], runs: [], tracked: {}, fetching: false, progress: null, mails: [], gmail: false }, tab = "jobs", shown = PAGE, filters = loadFilters();
+let fetchBefore = null, toastTimer = 0, justPicked = null;
+const openDetails = new Map(), drafts = new Map(), mailPicks = new Map(), openSections = new Set();
+
+function loadFilters() {
+  try { return { ...DEFAULTS, ...JSON.parse(localStorage.getItem("filters") || "{}") }; } catch { return { ...DEFAULTS }; }
+}
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children.filter(child => child !== null && child !== undefined && child !== "" && child !== false));
+  return node;
+}
+function icon(name) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg"), path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  for (const [key, value] of Object.entries({ viewBox: "0 0 24 24", class: `icon ${name}`, "aria-hidden": "true" })) svg.setAttribute(key, value);
+  path.setAttribute("d", ICONS[name]); svg.append(path);
+  return svg;
+}
+async function api(path, body) {
+  let response;
+  try {
+    response = await fetch(path, body && { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  } catch {
+    throw new Error(DOWN);
+  }
+  const result = await response.json();
+  if (!response.ok) throw new Error(result.error);
+  return result;
+}
+const money = value => "S$" + Math.round(value).toLocaleString("en-SG");
+const thousands = value => "S$" + Math.round(value / 1000).toLocaleString("en-SG") + "k";
+const day = value => new Date(value).toLocaleDateString("en-SG", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Singapore" });
+const openJobs = () => data.jobs.filter(job => !job.view_only && !job.closed && job.status !== "hidden" && job.status !== "rejected");
+const outLink = (href, text, className = "btn") => el("a", { className, href, target: "_blank", rel: "noopener noreferrer" }, text, icon("out"));
+const web = url => /^https?:\/\//.test(url || "");
+const typing = () => ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName) || Boolean(document.querySelector("dialog[open]"));
+// A coloured initial stands in for a company logo. The hue comes from the name, so each company keeps its colour.
+const levelsUrl = company => `https://www.levels.fyi/companies/${company.toLowerCase().replace(/ \(.*/, "").replace(/[^a-z0-9]+/g, "-")}/salaries`;
+let logoSet = new Set();
+function logo(name, small = false) {
+  const box = el("span", { className: "logo" + (small ? " sm" : ""), ariaHidden: "true" });
+  const initial = () => {
+    let hue = 0;
+    for (const char of name) hue = (hue * 31 + char.codePointAt(0)) % 360;
+    box.className = "logo" + (small ? " sm" : ""); box.style.setProperty("--h", hue);
+    box.replaceChildren((name.match(/[A-Za-z0-9]/)?.[0] || "?").toUpperCase());
+  };
+  if (!logoSet.has(name)) { initial(); return box; }
+  box.classList.add("img");
+  box.append(el("img", { src: "logos/" + data.logo_files[name], alt: "", loading: "lazy", decoding: "async", onerror: initial }));
+  return box;
+}
+
+function daysAgo(value) {
+  const key = date => date.toLocaleDateString("en-CA", { timeZone: "Asia/Singapore" });
+  return Math.round((Date.parse(key(new Date())) - Date.parse(key(new Date(value)))) / 864e5);
+}
+function ago(value) {
+  const days = daysAgo(value);
+  return days <= 0 ? "Today" : days === 1 ? "Yesterday" : days < 60 ? `${days} days ago` : `${Math.round(days / 30)} months ago`;
+}
+
+// Toasts confirm what just happened and offer Undo. Errors stay until closed.
+function toast(text, { undo, error } = {}) {
+  const box = $("toast");
+  clearTimeout(toastTimer);
+  box.className = error ? "error" : "";
+  box.setAttribute("role", error ? "alert" : "status");
+  box.replaceChildren(...[el("span", { textContent: text }),
+    undo ? el("button", { textContent: "Undo", onclick: () => { hideToast(); undo(); } }) : null,
+    el("button", { className: "x", ariaLabel: "Close message", onclick: hideToast }, icon("close"))].filter(Boolean));
+  box.hidden = false;
+  if (!error) toastTimer = setTimeout(hideToast, undo ? 8000 : 5000);
+}
+function hideToast() { clearTimeout(toastTimer); $("toast").hidden = true; }
+
+// Filters
+const same = (a, b) => JSON.stringify(Array.isArray(a) ? [...a].sort() : a) === JSON.stringify(Array.isArray(b) ? [...b].sort() : b);
+const FILTER_KEYS = ["search", "company", "pay", "payBasis", "unlisted", "source", "posted", "noAgency", "region", "role", "level"];
+// Picking Tech or Finance isn't a filter change: the role filter's starting point is that track's preset.
+const baseRole = () => PRESETS[trackOf(filters.role) || "tech"];
+const base = name => name === "role" ? baseRole() : DEFAULTS[name];
+const differs = (name, other = base(name)) => !same(filters[name], other);
+const changedKeys = () => FILTER_KEYS.filter(key => differs(key));
+function payMatches(job, f) {
+  if (!job.salary_max) return f.unlisted;
+  if (f.pay <= ANY_PAY) return true;
+  return (f.payBasis === "max" ? job.salary_max : job.salary_min) >= f.pay;
+}
+function matches(job, f = filters) {
+  if (f.company && job.company !== f.company) return false;
+  if (["mcf", "hn", "levels"].includes(f.source) && job.source !== f.source) return false;
+  if (f.source === "direct" && ["mcf", "manual", "hn", "levels"].includes(job.source)) return false;
+  if (f.noAgency && job.agency) return false;
+  if (f.posted && job.posted && daysAgo(job.posted) > f.posted) return false;
+  if (!["region", "role", "level"].every(name => f[name].includes(job[name]))) return false;
+  const words = f.search.toLowerCase().split(/\s+/).filter(Boolean), text = `${job.title} ${job.company}`.toLowerCase();
+  return words.every(word => text.includes(word)) && payMatches(job, f);
+}
+const SORTS = {
+  newest: ["Newest first", (a, b) => (b.posted || "").localeCompare(a.posted || "")],
+  oldest: ["Oldest first", (a, b) => (a.posted || "9").localeCompare(b.posted || "9")],
+  pay: ["Highest pay first", (a, b) => (b.salary_max || 0) - (a.salary_max || 0)],
+  company: ["Company A to Z", (a, b) => a.company.localeCompare(b.company)],
+};
+const GROUPS = { region: "Location", role: "Role", level: "Level" };
+const every = name => Object.keys(LABELS[name]);
+function listText(name, values) {
+  if (values.length === every(name).length) return "All";
+  if (!values.length) return "None";
+  const track = name === "role" && trackOf(values), missing = track ? TRACKS[track].filter(value => !values.includes(value)) : [];
+  if (track && !missing.length) return `All ${TRACK_NAMES[track].toLowerCase()}`;
+  if (track && missing.length <= 2 && values.length > 2) return `${TRACK_NAMES[track]} except ${missing.map(value => SHORT.role[value]).join(", ")}`;
+  const names = every(name).filter(value => values.includes(value)).map(value => SHORT[name][value]);
+  return names.length <= 2 ? names.join(", ") : `${names.slice(0, 2).join(", ")} +${names.length - 2}`;
+}
+const payText = f => f.pay > ANY_PAY ? `${money(f.pay)}+` : "Any";
+// Ways to widen the search, each with how many jobs it would show. Used when nothing matches.
+function widenings() {
+  const options = [
+    ["search", "Clear the search", { search: "" }], ["company", "Show all companies", { company: "" }], ["pay", "Any pay", { pay: ANY_PAY, unlisted: true }],
+    ["posted", "Any posting date", { posted: 0 }], ["source", "All sources", { source: "all" }], ["noAgency", "Include agencies", { noAgency: false }],
+    ...Object.keys(GROUPS).map(name => [name, `Any ${GROUPS[name].toLowerCase()}`, { [name]: every(name) }]),
+  ];
+  const jobs = openJobs();
+  return options.filter(([key, , change]) => differs(key, change[key]))
+    .map(([, label, change]) => ({ label, change, count: jobs.filter(job => matches(job, { ...filters, ...change })).length }))
+    .filter(option => option.count).sort((a, b) => b.count - a.count).slice(0, 3);
+}
+
+// Job rows
+function jobLink(job) {
+  return el("h3", { className: "job-title" }, web(job.url) ? el("a", { href: job.url, target: "_blank", rel: "noopener noreferrer", title: "Open the posting in a new tab", textContent: job.title }) : job.title);
+}
+async function setJob(job, change, message) {
+  const before = { status: job.status, status_at: job.status_at ?? null };
+  try { await api("/api/job", { id: job.id, ...change }); } catch (error) { return toast(error.message, { error: true }); }
+  if (change.status && change.status !== before.status && !("status_at" in change)) change = { ...change, status_at: new Date().toISOString() };
+  Object.assign(job, change);
+  render();
+  if (message) toast(message, { undo: () => setJob(job, before) });
+}
+function details(job) {
+  const open = openDetails.has(job.id);
+  return el("button", { id: `details-${job.id}`, className: "quiet", ariaExpanded: String(open), onclick: async event => {
+    if (openDetails.delete(job.id)) return render();
+    const button = event.currentTarget;
+    button.disabled = true;
+    try {
+      const { description } = await api("/api/job?id=" + encodeURIComponent(job.id));
+      openDetails.set(job.id, description);
+    } catch (error) { button.disabled = false; return toast(error.message, { error: true }); }
+    render();
+  } }, "Details", icon("down"));
+}
+// Turns the plain-text description into headings, paragraphs and lists.
+function formatDescription(job) {
+  const text = openDetails.get(job.id), box = el("div", { className: "description" });
+  if (!text) box.append(el("p", { className: "soft", textContent: "Read the full description on the employer's site." }));
+  const lines = (text || "").replace(/\r/g, "").split("\n").map(line => line.trim());
+  let list = null;
+  lines.forEach((line, index) => {
+    if (!line) { list = null; return; }
+    const bullet = line.match(/^(?:[-•*·▪●–]|\d{1,2}[.)])\s+(.+)/);
+    if (bullet) { if (!list) box.append(list = el("ul")); list.append(el("li", { textContent: bullet[1] })); return; }
+    list = null;
+    const more = lines.slice(index + 1).some(Boolean);
+    const heading = more && line.length <= 60 && (line.endsWith(":") || (!/[.,;!?)]$/.test(line) && line.split(/\s+/).length <= 7));
+    box.append(heading ? el("h4", { textContent: line.replace(/:$/, "") }) : el("p", { textContent: line }));
+  });
+  return box;
+}
+// Beside an open description: the exact date, and where to go next.
+function extras(job) {
+  return el("div", { className: "extras" }, el("div", { className: "soft", textContent: job.posted ? `Posted ${day(job.posted)}` : "Posting date unknown" }),
+    job.salary_max ? el("div", { className: "soft year", textContent: `${range(job, thousands, 12)} a year` }) : null,
+    el("div", { className: "actions" }, web(job.url) ? outLink(job.url, "Open posting", "btn primary") : null,
+      job.view_only ? null : outLink(levelsUrl(job.company), job.salary_max ? "Compare on levels.fyi" : "Pay on levels.fyi"),
+      el("button", { className: "quiet", textContent: "Close details", onclick: () => { openDetails.delete(job.id); render(); document.getElementById(`details-${job.id}`)?.focus(); } })));
+}
+function dateLine(job) {
+  if (tab === "mine" && job.status_at && job.status !== "new") return `${LABELS.status[job.status]} ${day(job.status_at)}`;
+  return job.posted ? ago(job.posted) : "Posting date unknown";
+}
+const range = (job, show, months = 1) => (job.salary_min && job.salary_min !== job.salary_max ? `${show(job.salary_min * months)} to ` : "") + show(job.salary_max * months);
+function payBlock(job, scale) {
+  if (!job.salary_max) return el("div", { className: "pay" }, el("span", { className: "amount none", textContent: "Pay not listed" }), " ", job.view_only ? null : outLink(levelsUrl(job.company), "Pay on levels.fyi", "link per"));
+  const source = job.source === "levels" ? el("span", { className: "per", textContent: " Levels.fyi estimate", title: "Base pay from Levels.fyi, converted from USD" })
+    : job.salary_from_mcf ? el("span", { className: "per", textContent: " Pay from MyCareersFuture", title: "From the matching MyCareersFuture listing" }) : null;
+  return el("div", { className: "pay" }, el("span", { className: "amount", textContent: range(job, money) }), el("span", { className: "per" }, " a month", el("span", { className: "year", textContent: `, ${range(job, thousands, 12)} a year` })), source, scale && payBar(job, scale));
+}
+function payBar(job, scale) {
+  const at = value => Math.min(98, value / scale.end * 98), low = at(job.salary_min || job.salary_max);
+  return el("span", { className: "scale", ariaHidden: "true" }, el("i", { style: `left:${low}%;width:${at(job.salary_max) - low}%` }), el("b", { style: `left:${at(scale.median)}%` }));
+}
+function pickButton(job) {
+  const chosen = job.status !== "new", shortlisted = job.status === "shortlisted";
+  // Shortlisted turns into "Remove" on hover, so the click's effect is never a surprise. Right after shortlisting it waits for the pointer to leave first.
+  const settle = event => event.currentTarget.classList.remove("fresh");
+  const shortlist = async () => { justPicked = job.id; await setJob(job, { status: "shortlisted" }, "Shortlisted. It's under My applications."); justPicked = null; };
+  const label = shortlisted ? [el("span", { className: "done", textContent: "Shortlisted" }), el("span", { className: "undo", textContent: "Remove" })] : [chosen ? LABELS.status[job.status] : "Shortlist"];
+  return el("button", { id: `pick-${job.id}`, ariaPressed: String(chosen), className: `pick${chosen ? " picked" : ""}${justPicked === job.id ? " fresh" : ""}`, disabled: chosen && !shortlisted, onpointerleave: settle, onblur: settle,
+    ariaLabel: shortlisted ? "Shortlisted. Click to take it off your shortlist" : null, title: shortlisted ? "Take it off your shortlist" : chosen ? LABELS.status[job.status] : "Shortlist",
+    onclick: () => shortlisted ? setJob(job, { status: "new" }, "Removed from your shortlist.") : shortlist() }, icon("bookmark"), el("span", { className: "label" }, ...label));
+}
+function statusSelect(job) {
+  const select = el("select", { id: `status-${job.id}`, className: "pick", ariaLabel: `Status of ${job.title}`,
+    onchange: event => setJob(job, { status: event.target.value }, `Moved to ${LABELS.status[event.target.value]}.`) });
+  for (const [value, label] of Object.entries(LABELS.status)) if (value !== "new") select.append(el("option", { value, textContent: label, selected: value === job.status }));
+  return select;
+}
+function jobCard(job, scale) {
+  const quiet = (id, textContent, title, onclick) => el("button", { id: `${id}-${job.id}`, className: "quiet", textContent, title, onclick });
+  const acts = el("div", { className: "acts" }, details(job));
+  if (tab === "jobs" && !job.view_only && job.status === "new") acts.append(quiet("hide", "Hide", "Hidden jobs move to the bottom of My applications", () => setJob(job, { status: "hidden" }, "Hidden. You can bring it back from My applications.")));
+  if (tab === "mine") {
+    acts.append(quiet("edit", job.notes ? "Edit note" : "Add note", "", () => editNote(job)));
+    if (["shortlisted", "ready"].includes(job.status)) acts.append(quiet("remove", "Remove", "Remove from shortlist", () => setJob(job, { status: "new" }, "Removed from your shortlist. It's back in Jobs.")));
+    if (["hidden", "rejected"].includes(job.status) && !job.closed) acts.append(quiet("restore", "Back to Jobs", "", () => setJob(job, { status: "new" }, "Back in the Jobs list.")));
+  }
+  const card = el("article", { className: "job" }, logo(job.company),
+    el("div", { className: "job-main" }, jobLink(job),
+      el("div", { className: "meta" }, el("span", { className: "company", textContent: job.company }), job.location ? el("span", { textContent: job.location }) : null,
+        job.view_only && job.team ? el("span", { className: "tag", textContent: job.team }) : null, job.agency ? el("span", { className: "tag", textContent: "Agency" }) : null,
+        tab === "jobs" && ["ready", "applied"].includes(job.status) ? el("span", { className: "tag narrow", textContent: LABELS.status[job.status] }) : null,
+        job.closed ? el("span", { className: "tag warn", textContent: "No longer listed" }) : null),
+      el("div", { className: "when" }, el("span", { textContent: dateLine(job), title: job.posted ? `Posted ${day(job.posted)}` : "" }),
+        VIA[job.source] ? el("span", { textContent: `${tab === "mine" ? "from" : "via"} ${SOURCE_NAMES[job.source]}`, title: VIA[job.source] }) : null),
+      job.notes.trim() ? el("div", { className: "note", textContent: job.notes.trim() }) : null),
+    payBlock(job, scale), tab === "mine" ? statusSelect(job) : job.view_only ? null : pickButton(job), acts);
+  if (tab === "mine" && drafts.has(job.id)) card.append(noteEditor(job));
+  if (openDetails.has(job.id)) card.append(formatDescription(job), extras(job));
+  return card;
+}
+function editNote(job) {
+  if (!drafts.has(job.id)) { drafts.set(job.id, job.notes.trim()); render(); }
+  document.getElementById(`note-${job.id}`).focus();
+}
+function noteEditor(job) {
+  const box = el("textarea", { id: `note-${job.id}`, value: drafts.get(job.id), rows: 3, maxLength: 5000, ariaLabel: `Note for ${job.title}`,
+    oninput: event => drafts.set(job.id, event.target.value) });
+  const save = async () => {
+    const notes = drafts.get(job.id).trim();
+    try { await api("/api/job", { id: job.id, notes }); } catch (error) { return toast(error.message, { error: true }); }
+    drafts.delete(job.id);
+    job.notes = notes;
+    render();
+    toast("Note saved.");
+  };
+  return el("div", { className: "editor" }, box, el("div", { className: "actions" }, el("button", { className: "primary", textContent: "Save note", onclick: save }),
+    el("button", { textContent: "Cancel", onclick: () => { drafts.delete(job.id); render(); } })));
+}
+
+// Gmail
+function suggestion(kind, status) {
+  if (kind === "rejected") return status === "rejected" ? null : "rejected";
+  return ["applied", "interview", "offer"].includes(kind) && ["new", "shortlisted", "ready"].includes(status) ? "applied" : null;
+}
+function mailCard(mail) {
+  const options = mail.candidates.length ? mail.candidates : data.jobs.filter(job => !job.view_only && ["shortlisted", "ready", "applied"].includes(job.status));
+  const picked = mailPicks.get(mail.id) ?? mail.job_id ?? (options.length === 1 ? options[0].id : "");
+  const job = options.find(item => item.id === picked), status = job && suggestion(mail.kind, job.status);
+  const actions = el("div", { className: "actions" });
+  if (options.length > 1) actions.append(el("select", { id: `mailjob-${mail.id}`, ariaLabel: `Job that the email “${mail.subject}” is about`, onchange: event => { mailPicks.set(mail.id, event.target.value); render(); } },
+    el("option", { value: "", textContent: "Which job is this about?" }),
+    ...options.map(item => el("option", { value: item.id, selected: item.id === picked, textContent: `${item.company}: ${item.title} (${LABELS.status[item.status]})` }))));
+  if (options.length) actions.append(el("button", { id: `mailok-${mail.id}`, className: "primary", disabled: !job, onclick: () => mailAction(mail, { action: "accept", job_id: picked }),
+    textContent: status ? `Mark ${LABELS.status[status].toLowerCase()} and add note` : "Add to notes" }));
+  actions.append(el("button", { id: `maildismiss-${mail.id}`, textContent: "Dismiss", onclick: () => mailAction(mail, { action: "dismiss" }) }),
+    outLink(`https://mail.google.com/mail/#all/${encodeURIComponent(mail.thread_id)}`, "Open in Gmail", "link"));
+  return el("article", { className: "mail" }, logo(mail.sender),
+    el("div", {},
+      el("div", { className: "meta" }, el("span", { className: "tag" + (mail.kind === "rejected" ? " warn" : ""), textContent: LABELS.mail[mail.kind] }),
+        el("span", { textContent: `${ago(mail.received)}, from ${mail.sender}` })),
+      el("h3", { className: "job-title", textContent: mail.subject }), el("div", { className: "soft", textContent: mail.snippet }),
+      options.length === 1 && job ? el("div", { className: "match", textContent: `About: ${job.company}, ${job.title} (${LABELS.status[job.status]})` }) : null,
+      !mail.candidates.length ? el("div", { className: "match", textContent: options.length ? "Couldn't tell which job this is. Choose it from your applications."
+        : "Couldn't match this to a job. Add the job with “Add a job link” first, or dismiss this." }) : null, actions));
+}
+async function mailAction(mail, body) {
+  try { await api("/api/mail", { id: mail.id, ...body }); } catch (error) { return toast(error.message, { error: true }); }
+  mailPicks.delete(mail.id);
+  await load();
+  toast(body.action === "dismiss" ? "Email dismissed." : "Saved to the job's notes.");
+}
+function gmailHelp() {
+  const step = (...parts) => el("li", {}, ...parts);
+  return el("details", { className: "help", open: openSections.has("gmail"), ontoggle: event => event.target.open ? openSections.add("gmail") : openSections.delete("gmail") },
+    el("summary", {}, icon("down"), "Track replies from companies: connect Gmail (optional, read-only)"),
+    el("p", { className: "soft", textContent: "Each fetch then reads the last 30 days of mail for confirmations, rejections, interviews and offers, and suggests status changes here. Nothing changes until you click. The app can't send, delete or label mail." }),
+    el("ol", {},
+      step("In ", outLink("https://console.cloud.google.com/", "Google Cloud console", ""), ", create a project and enable the Gmail API."),
+      step("Under Google Auth Platform, choose Get started, name the app (say, sg-tech-jobs), choose External, then Publish app. Left in Testing, Google signs you out every 7 days."),
+      step("Under Clients, create a Desktop app client and save its JSON file as ", el("code", { textContent: "data/google_client.json" }), "."),
+      step("In this app's folder, run ", el("code", { textContent: "uv run mail.py --connect" }), " and sign in. Google warns the app isn't verified because you made it yourself: choose Advanced, then Go to (your app's name).")),
+    el("p", { className: "soft", textContent: "The full steps are under “Connect Gmail” in README.md." }));
+}
+function mailSection() {
+  const run = data.runs.find(item => item.source === "gmail"), nodes = [];
+  if (!data.gmail && !window.PUBLIC) nodes.push(gmailHelp());
+  else if (run?.error) nodes.push(el("div", { className: "notice warn", role: "alert", textContent: `Couldn't check Gmail: ${run.error}` }));
+  if (data.mails.length) nodes.push(el("h2", { className: "section" }, "New job emails", el("span", { className: "count hot", textContent: data.mails.length })),
+    el("p", { className: "soft", textContent: "Matched by company name, so check the job before you confirm. Nothing changes until you click." }), el("div", { className: "list" }, ...data.mails.map(mailCard)));
+  else if (data.gmail && !run?.error) nodes.push(el("p", { className: "soft", textContent: run ? `No new job emails. Gmail checked ${ago(run.at).toLowerCase()}.` : "Gmail will be checked on the next fetch." }));
+  return nodes;
+}
+
+function pagedList(jobs, scale) {
+  const nodes = [el("div", { className: "list" }, ...jobs.slice(0, shown).map(job => jobCard(job, scale)))];
+  if (jobs.length > shown) nodes.push(el("button", { className: "more", textContent: `Show ${Math.min(PAGE, jobs.length - shown)} more of ${(jobs.length - shown).toLocaleString()}`, onclick: () => { shown += PAGE; render(); } }));
+  return nodes;
+}
+function table(name, headings, rows) {
+  const cell = (tag, value, index) => el(tag, { className: index && typeof rows[0]?.[index] === "number" ? "n" : "" }, value instanceof Node ? value : String(value));
+  return el("div", { className: "list" }, el("table", { className: name }, el("thead", {}, el("tr", {}, ...headings.map((h, i) => cell("th", h, i)))),
+    el("tbody", {}, ...rows.map(row => el("tr", {}, ...row.map((value, i) => cell("td", value, i)))))));
+}
+function countBy(jobs, key) {
+  const counts = new Map();
+  for (const job of jobs) counts.set(key(job), (counts.get(key(job)) || 0) + 1);
+  return [...counts].sort((a, b) => b[1] - a[1]);
+}
+function median(values) {
+  const sorted = [...values].sort((a, b) => a - b), middle = Math.floor(sorted.length / 2);
+  return sorted.length % 2 ? sorted[middle] : (sorted[middle - 1] + sorted[middle]) / 2;
+}
+function sourceName(source) {
+  return SOURCE_NAMES[source] || Object.keys(data.tracked).find(name => data.tracked[name] === source) || source;
+}
+function fetchStatus(progress) {
+  // Name what's left near the end, where the slow sources are, so a long wait never looks frozen.
+  if (!progress?.total) return "Fetching…";
+  if (progress.step) return progress.step + "…";
+  const left = progress.waiting || [];
+  if (left.length && left.length <= 3) return `Fetching ${left.map(sourceName).join(", ")} (${progress.done} of ${progress.total})`;
+  return `Fetching ${progress.done} of ${progress.total} sources`;
+}
+function trackSwitch() {
+  return el("div", { className: "track", role: "group", ariaLabel: "Kind of job" }, ...Object.entries(TRACK_NAMES).map(([key, label]) => {
+    const count = openJobs().filter(job => matches(job, { ...filters, role: PRESETS[key] })).length;
+    return el("button", { id: `track-${key}`, ariaPressed: String(trackOf(filters.role) === key), title: `Show ${label.toLowerCase()} roles. Pick single roles under Role in the filters.`,
+      onclick: () => { filters.role = PRESETS[key]; syncFilters(); changed(); } },
+      label, data.jobs.length ? el("b", { textContent: count.toLocaleString() }) : null);
+  }));
+}
+function emptyList(title, text, ...buttons) {
+  return el("div", { className: "empty" }, el("h3", { textContent: title }), text ? el("p", { textContent: text }) : null, buttons.length ? el("div", { className: "actions" }, ...buttons) : null);
+}
+function emptyJobs() {
+  if (!data.jobs.length) return emptyList("No jobs yet", data.fetching ? "The first fetch is running and takes a few minutes. Jobs appear here when it's done."
+    : "The list is being updated. Check back in a few minutes.");
+  const options = widenings();
+  const wide = { ...DEFAULTS, pay: ANY_PAY, region: every("region"), role: every("role"), level: every("level"), search: filters.search };
+  const searchAlone = filters.search && !openJobs().some(job => matches(job, wide));
+  return emptyList("No jobs match", searchAlone ? `No job title or company contains “${filters.search}”.` : options.length ? "Try one of these:" : "",
+    ...options.map(option => el("button", { textContent: `${option.label} (${option.count.toLocaleString()})`, onclick: () => { Object.assign(filters, option.change); syncFilters(); changed(); } })),
+    ...(changedKeys().length ? [el("button", { className: "quiet", textContent: "Reset filters", onclick: resetFilters })] : []));
+}
+
+const titled = (title, text) => [el("h2", { textContent: title }), el("p", { textContent: text })];
+const HEADS = {
+  jobs: () => [],
+  mine: () => titled("My applications", "Your shortlist, statuses and notes are saved in this browser only. No account needed."),
+  companies: () => titled("Companies", "Choose a company to see its jobs."),
+  sites: () => titled("Other job sites", "The app can't read these automatically. Found a job there? Add it with “Add a job link” to track it here. Each link opens the site in a new tab."),
+};
+const VIEWS = {
+  jobs() {
+    const jobs = openJobs().filter(job => matches(job)).sort(SORTS[filters.sort][1]);
+    const sort = el("select", { id: "sort", ariaLabel: "Sort", onchange: event => { filters.sort = event.target.value; changed(); } });
+    for (const [value, [label]] of Object.entries(SORTS)) sort.append(el("option", { value, textContent: label, selected: value === filters.sort }));
+    const paid = jobs.filter(job => job.salary_max), mid = paid.length ? median(paid.map(job => ((job.salary_min || job.salary_max) + job.salary_max) / 2)) : 0;
+    const companies = new Set(jobs.map(job => job.company)).size, plural = jobs.length === 1 ? "" : "s";
+    // The pay bars end where nearly all of these jobs' pay does, rounded up, so a few very high ranges don't squash the rest.
+    const tops = paid.map(job => job.salary_max).sort((a, b) => a - b), scale = mid && { median: mid, end: Math.ceil(tops[Math.floor((tops.length - 1) * .95)] / 5000) * 5000 };
+    const back = history.state?.from === "companies" && filters.company ? el("button", { id: "backToCompanies", textContent: "Back to Companies", onclick: () => history.back() }) : null;
+    const title = `${jobs.length.toLocaleString()} job${plural}${filters.company ? ` at ${filters.company}` : ""}`, stats = el("div", { className: "stats" },
+      el("span", { className: "long" }, el("b", { textContent: companies.toLocaleString() }), companies === 1 ? " company" : " companies"),
+      el("span", {}, el("b", { textContent: paid.length.toLocaleString() }), " list their pay"),
+      mid ? el("span", { title: "Median of the midpoints of the listed pay ranges. The same line marks it on each pay bar." }, el("i", { className: "mark" }), "Median ", el("b", { textContent: money(mid) }), " a month", el("span", { className: "long", textContent: ` (${thousands(mid * 12)} a year)` })) : null);
+    $("done").textContent = `Show ${jobs.length.toLocaleString()} job${plural}`;
+    return [...failures(), back, ...(jobs.length ? [el("div", { className: "summary" }, el("div", { className: "totals" }, el("h2", { textContent: title }), stats), sort), ...pagedList(jobs, scale)] : [emptyJobs()])].filter(Boolean);
+  },
+  mine() {
+    const nodes = [], counts = {};
+    for (const status of ["ready", "shortlisted", "applied", "rejected", "hidden"]) {
+      const jobs = data.jobs.filter(job => !job.view_only && job.status === status).sort((a, b) => (b.status_at || "").localeCompare(a.status_at || "") || SORTS.newest[1](a, b));
+      counts[status] = jobs.length;
+      if (!jobs.length) continue;
+      const title = status === "hidden" ? `Hidden from Jobs` : LABELS.status[status];
+      const heading = [title, el("span", { className: "count", textContent: jobs.length })];
+      if (["rejected", "hidden"].includes(status)) {  // past jobs, folded away so the active ones stay in view
+        nodes.push(el("details", { className: "section", id: `section-${status}`, open: openSections.has(status), ontoggle: event => event.target.open ? openSections.add(status) : openSections.delete(status) },
+          el("summary", {}, el("h2", {}, title), heading[1], icon("down")), el("div", { className: "list mine" }, ...jobs.map(job => jobCard(job)))));
+      } else nodes.push(el("h2", { className: "section", id: `section-${status}`, tabIndex: -1 }, ...heading), el("div", { className: "list mine" }, ...jobs.map(job => jobCard(job))));
+    }
+    const jump = status => counts[status] ? el("button", { onclick: () => {
+      const target = $(`section-${status}`), summary = target.querySelector("summary");
+      if (summary) target.open = true;
+      (summary || target).focus({ preventScroll: true });
+      target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    } }, LABELS.status[status], el("b", { textContent: counts[status] })) : null;
+    return [...(nodes.length ? [el("div", { className: "jumps" }, ...["ready", "shortlisted", "applied", "rejected"].map(jump))] : []), ...mailSection(),
+      ...(nodes.length ? nodes : [emptyList("Nothing here yet", "Shortlist jobs from the Jobs tab, or add one with “Add a job link”.", el("button", { className: "primary", textContent: "Browse jobs", onclick: () => go("jobs") }))])];
+  },
+  companies() {
+    const jobs = openJobs(), matching = new Map(countBy(jobs.filter(job => matches({ ...job, company: filters.company || job.company })), job => job.company));
+    const track = trackOf(filters.role), all = new Map(countBy(jobs.filter(job => !track || TRACKS[track].includes(job.role)), job => job.company)), runs = new Map(data.runs.map(run => [run.source, run]));
+    const names = [...new Set([...Object.keys(data.tracked), ...all.keys()])];
+    const pick = name => el("button", { className: "who", onclick: () => go("jobs", { company: name, from: "companies" }) }, logo(name, true), name);
+    const row = name => [pick(name), matching.get(name) || 0, all.get(name) || 0, outLink(levelsUrl(name), "Salaries", "link")];
+    const order = (a, b) => (matching.get(b) || 0) - (matching.get(a) || 0) || (all.get(b) || 0) - (all.get(a) || 0) || a.localeCompare(b);
+    const direct = names.filter(name => data.tracked[name]).sort(order), others = names.filter(name => !data.tracked[name]).sort(order);
+    const state = name => {
+      const run = runs.get(data.tracked[name]);
+      return !run ? el("span", { className: "soft", textContent: "Not fetched yet" }) : run.error ? el("span", { className: "tag warn", title: run.error, textContent: "Couldn't refresh, showing earlier jobs" })
+        : el("span", { className: "soft", textContent: `Updated ${ago(run.at).toLowerCase()}` });
+    };
+    const allName = track ? `All ${TRACK_NAMES[track].toLowerCase()}` : "All jobs";
+    const summary = [payText(filters) === "Any" ? "any pay" : payText(filters), ...Object.keys(GROUPS).map(name => listText(name, filters[name]))].join("; ");
+    const section = (title, names) => el("h2", { className: "section" }, title, el("span", { className: "count", textContent: names.length.toLocaleString() }));
+    return [el("div", { className: "summary legend" }, trackSwitch(), el("p", { className: "soft grow", textContent: `“Match” counts jobs that pass your Jobs filters (${summary}). “${allName}” ignores them.` }),
+      el("button", { textContent: "Change filters", onclick: () => go("jobs") })),
+      section("Company careers sites", direct), table("companies", ["Company", "Match", allName, "Pay data", "Status"], direct.map(name => [...row(name), state(name)])),
+      section("Other employers on MyCareersFuture", others), table("companies", ["Company", "Match", allName, "Pay data"], others.map(row))];
+  },
+  sites() {
+    const who = site => el("div", { className: "who" }, logo(site.name, true), el("div", {}, site.name, site.covers && site.covers !== site.name ? el("small", { textContent: site.covers }) : null));
+    return [table("sites", ["Site", "Why it isn't automatic", ""], (data.manual_sites || []).map(site => [who(site), el("span", { className: "soft", textContent: site.why || "" }),
+      web(site.url) ? outLink(site.url, "Open site") : el("span", { className: "soft", textContent: "No link" })]))];
+  },
+};
+
+// The tabs, and the band under them: the search on Jobs, a title on the others.
+function drawTop() {
+  $("tabs").replaceChildren(...Object.entries(TABS).map(([key, label]) => {
+    const count = key === "mine" ? data.jobs.filter(job => ["shortlisted", "ready"].includes(job.status)).length : 0;
+    const mails = key === "mine" ? data.mails.length : 0;
+    return el("button", { id: `tab-${key}`, ariaCurrent: String(key === tab), ariaLabel: label, onclick: () => go(key) },
+      el("span", { className: "tab-long", textContent: label }), el("span", { className: "tab-short", textContent: TABS_SHORT[key] }),
+      count ? el("span", { className: "count", textContent: count, title: "On your shortlist" }) : null,
+      mails ? el("span", { className: "count hot", textContent: `${mails} email${mails > 1 ? "s" : ""}` }) : null);
+  }));
+  $("finder").hidden = $("chips").hidden = tab !== "jobs";
+  $("head").replaceChildren(...HEADS[tab]());
+}
+function render() {
+  const focused = document.activeElement, focusId = focused?.id, caret = focused?.selectionStart;
+  drawTop(); filterBar();
+  $("view").replaceChildren(...VIEWS[tab]());
+  restoreFocus(focusId, caret);
+  const last = data.runs.map(run => run.at).sort().at(-1), progress = data.progress;
+  $("fetch").disabled = data.fetching;
+  $("fetch").textContent = data.fetching ? "Fetching…" : "Fetch now";
+  $("fetched").textContent = data.fetching ? fetchStatus(progress)
+    : last ? "Updated " + new Date(last).toLocaleString("en-SG", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : "Not fetched yet";
+  $("fetched").title = "Jobs are refreshed twice a day.";
+  $("fetch").title = `${$("fetched").textContent}. ${$("fetched").title}`;  // the status text is hidden on narrow screens
+}
+function restoreFocus(id, caret) {
+  const target = id && document.getElementById(id);
+  if (!target || target === document.activeElement) return;
+  target.focus({ preventScroll: true });
+  if (target.tagName === "TEXTAREA") target.setSelectionRange(caret, caret);
+}
+// One quiet line, on the Jobs tab only. Dismissing it hides it until a different set of sources fails.
+function failures() {
+  const failed = data.runs.filter(run => run.error && run.source !== "gmail");
+  const key = failed.map(run => run.source).sort().join(",");
+  if (!failed.length || localStorage.getItem("dismissedFailures") === key) return [];
+  const names = failed.map(run => sourceName(run.source));
+  const list = names.length > 4 ? `${names.slice(0, 4).join(", ")} and ${names.length - 4} more` : names.join(", ");
+  return [el("div", { className: "notice", title: failed.map(run => `${sourceName(run.source)}: ${run.error}`).join("\n") },
+    el("span", { className: "grow", textContent: `Couldn't refresh ${list} on the last fetch, so their earlier jobs are shown.` }),
+    el("button", { className: "quiet", textContent: "See which", onclick: () => go("companies") }),
+    el("button", { className: "quiet", ariaLabel: "Dismiss", title: "Dismiss until something else fails", onclick: () => { localStorage.setItem("dismissedFailures", key); render(); } }, icon("close")))];
+}
+function changed() { localStorage.setItem("filters", JSON.stringify(filters)); shown = PAGE; render(); }
+function resetFilters() { filters = { ...DEFAULTS, sort: filters.sort, role: baseRole() }; syncFilters(); changed(); toast("Filters are back to your defaults."); }
+
+// Tabs and company picks go into the browser history, so Back returns to where you were, scrolled to the same place.
+history.scrollRestoration = "manual";
+function go(next, { company, from } = {}) {
+  history.replaceState({ ...history.state, scroll: scrollY, shown }, "");
+  if (company !== undefined) filters.company = company;
+  else if (history.state?.from === "companies") filters.company = "";  // leaving a company picked from the Companies tab
+  tab = next;
+  history.pushState({ tab, company: filters.company, from }, "", "#" + tab);
+  syncFilters(); changed(); scrollTo(0, 0);
+}
+addEventListener("popstate", event => {
+  const state = event.state || {};
+  tab = TABS[state.tab] ? state.tab : "jobs";
+  if ("company" in state) filters.company = state.company;
+  syncFilters(); changed();
+  if (state.shown > PAGE) { shown = state.shown; render(); }
+  scrollTo(0, state.scroll || 0);
+});
+
+function filterBar() {
+  $("track").replaceChildren(...(tab === "jobs" ? [trackSwitch()] : []));
+  for (const name of Object.keys(GROUPS)) {
+    $(`${name}Summary`).textContent = listText(name, filters[name]);
+    $(`${name}Summary`).title = every(name).filter(value => filters[name].includes(value)).map(value => LABELS[name][value]).join(", ");
+    $(`${name}Drop`).classList.toggle("on", differs(name));
+  }
+  $("paySummary").textContent = payText(filters);
+  $("payDrop").classList.toggle("on", !same(filters.pay, DEFAULTS.pay) || !filters.unlisted || filters.payBasis !== "max");
+  const extra = [filters.company, filters.source !== "all" && $("source").selectedOptions[0].textContent, filters.noAgency && "No agencies"].filter(Boolean);
+  $("moreSummary").textContent = extra.join(", ") || "All";
+  $("moreDrop").classList.toggle("on", extra.length > 0); $("postedCell").classList.toggle("on", filters.posted !== DEFAULTS.posted);
+  $("clear").hidden = !filters.search;
+  const edits = changedKeys();
+  $("reset").disabled = !edits.length;
+  $("reset").title = edits.length ? "Go back to your default filters" : "These are your default filters";
+  // Chips list only what differs from the defaults. The filters always show the full state, and the search box shows its own text.
+  const chip = (text, reset) => el("button", { className: "chip", ariaLabel: `Undo filter: ${text}`, title: "Back to the default",
+    onclick: () => { reset(); syncFilters(); changed(); } }, text, icon("close"));
+  const back = (...keys) => () => { for (const key of keys) filters[key] = base(key); };
+  const chips = [];
+  if (filters.company) chips.push(chip(`Company: ${filters.company}`, back("company")));
+  if (!same(filters.pay, DEFAULTS.pay) || filters.payBasis !== "max") chips.push(chip(filters.pay > ANY_PAY ? `Pay ${filters.payBasis === "max" ? "reaches" : "starts at"} ${money(filters.pay)}` : "Any pay", back("pay", "payBasis")));
+  if (!filters.unlisted) chips.push(chip("Pay listed only", back("unlisted")));
+  if (filters.posted) chips.push(chip(`Posted: ${$("posted").selectedOptions[0]?.textContent.toLowerCase() || "recent"}`, back("posted")));
+  if (filters.source !== "all") chips.push(chip(`Source: ${$("source").selectedOptions[0].textContent}`, back("source")));
+  if (filters.noAgency) chips.push(chip("No agencies", back("noAgency")));
+  for (const name of Object.keys(GROUPS)) if (differs(name)) {
+    chips.push(chip(`${GROUPS[name]}: ${listText(name, filters[name])}`, back(name)));
+  }
+  if (chips.length) chips.push(el("button", { className: "quiet", textContent: "Reset filters", onclick: resetFilters }));
+  $("chips").replaceChildren(...chips);
+  $("filterToggle").replaceChildren(...[icon("sliders"), "Filters", chips.length > 1 && el("span", { className: "count hot", textContent: chips.length - 1 })].filter(Boolean));
+}
+
+function setPay(value) {
+  filters.pay = Math.max(ANY_PAY, Number(value) || ANY_PAY);
+  syncPay(); changed();
+}
+function syncPay() {
+  $("payNumber").value = filters.pay; $("payRange").value = filters.pay;
+  $("payYear").textContent = filters.pay <= ANY_PAY ? "Any pay" : `${thousands(filters.pay * 12)} a year`;
+}
+function syncFilters() {
+  syncPay();
+  for (const id of ["search", "payBasis", "source", "posted"]) $(id).value = String(filters[id]);
+  for (const id of ["unlisted", "noAgency"]) $(id).checked = filters[id];
+  const names = [...new Set(openJobs().map(job => job.company))].sort((a, b) => a.localeCompare(b));
+  if (filters.company && !names.includes(filters.company)) names.push(filters.company);
+  $("company").replaceChildren(el("option", { value: "", textContent: "All companies" }), ...names.map(name => el("option", { value: name, textContent: name })));
+  $("company").value = filters.company;
+  for (const name of Object.keys(GROUPS)) {
+    const box = value => el("label", { className: "check" }, el("input", { type: "checkbox", checked: filters[name].includes(value),
+      onchange: event => { filters[name] = event.target.checked ? [...filters[name], value] : filters[name].filter(item => item !== value); changed(); } }), LABELS[name][value]);
+    const boxes = name === "role" ? Object.entries(TRACKS).map(([key, roles]) => el("div", {}, el("div", { className: "subhead", textContent: TRACK_NAMES[key] }), ...roles.map(box)))
+      : every(name).map(box);
+    $(name).replaceChildren($(name).querySelector("legend"), ...boxes);
+  }
+}
+async function load() {
+  const wasFetching = data.fetching;
+  try {
+    data = await api("/api/jobs");
+  } catch {
+    const [problem, fix] = DOWN.split(/(?<=\.) /);
+    $("view").replaceChildren(emptyList(problem, fix, el("button", { textContent: "Try again", onclick: load })));
+    return;
+  }
+  logoSet = new Set(data.logos || []);
+  DEFAULTS.pay = data.pay_target; filters.pay ??= data.pay_target; syncFilters(); render();
+  if (wasFetching && !data.fetching && fetchBefore) {
+    const fresh = data.jobs.filter(job => !fetchBefore.has(job.id)), fits = openJobs().filter(job => !fetchBefore.has(job.id) && matches(job)).length;
+    const failed = data.runs.filter(run => run.error && run.source !== "gmail").length;
+    toast(`Fetch finished: ${fresh.length ? `${fresh.length} new listings, ${fits} match your filters` : "no new listings"}${failed ? `. ${failed} sources couldn't refresh` : ""}.`);
+    fetchBefore = null;
+  }
+  if (data.fetching) setTimeout(load, 3000);
+}
+
+$("payRange").oninput = event => setPay(event.target.value);
+$("payNumber").onchange = event => setPay(event.target.value);
+$("search").oninput = event => { filters.search = event.target.value; changed(); };
+for (const id of ["payBasis", "company", "source"]) $(id).onchange = event => { filters[id] = event.target.value; changed(); };
+$("posted").onchange = event => { filters.posted = Number(event.target.value); changed(); };
+for (const id of ["unlisted", "noAgency"]) $(id).onchange = event => { filters[id] = event.target.checked; changed(); };
+$("clear").onclick = () => { filters.search = $("search").value = ""; changed(); $("search").focus(); };
+$("reset").onclick = resetFilters;
+$("fetch").onclick = async () => {
+  fetchBefore = new Set(data.jobs.map(job => job.id));
+  data.fetching = true; data.progress = null;
+  render();
+  try { await api("/api/fetch", {}); setTimeout(load, 2000); } catch (error) { data.fetching = false; fetchBefore = null; render(); toast(error.message, { error: true }); }
+};
+document.addEventListener("visibilitychange", () => {  // pick up changes made outside this page, like statuses set from the terminal
+  if (!document.hidden && !typing() && !data.fetching) load();
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "/" && !typing() && !event.ctrlKey && !event.metaKey && !event.altKey) {
+    event.preventDefault();
+    if (tab !== "jobs") go("jobs");
+    closeFilters(); scrollTo(0, 0); $("search").focus();
+  }
+  const menu = event.key === "Escape" && !narrow.matches && menus.find(item => item.open);
+  if (menu) { menu.open = false; menu.firstElementChild.focus(); }
+});
+// On wide screens each filter is a menu: using anything outside it closes it. On narrow ones they unfold inside the tray.
+const narrow = matchMedia("(max-width:900px)"), menus = [...$("filters").querySelectorAll("details")];
+function closeMenus(event) { if (!narrow.matches) for (const menu of menus) if (!menu.contains(event.target)) menu.open = false; }
+function closeFilters() { $("filters").togglePopover?.(false); for (const menu of menus) menu.open = narrow.matches && menu.id === "moreDrop"; }
+document.addEventListener("pointerdown", closeMenus); document.addEventListener("focusin", closeMenus);
+narrow.addEventListener("change", closeFilters); closeFilters();
+const systemDark = matchMedia("(prefers-color-scheme: dark)");
+const isDark = () => (document.documentElement.dataset.theme || (systemDark.matches ? "dark" : "light")) === "dark";
+function labelTheme() { $("theme").title = $("theme").ariaLabel = isDark() ? "Switch to light mode" : "Switch to dark mode"; }
+$("theme").onclick = () => {
+  const next = isDark() ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem("theme", next); } catch {}  // private windows may refuse; the switch still works until reload
+  labelTheme();
+};
+systemDark.addEventListener("change", labelTheme);
+labelTheme();
+$("add").onclick = () => { $("addError").textContent = ""; $("addDialog").showModal(); };
+$("addCancel").onclick = () => $("addDialog").close();
+$("addForm").onsubmit = async event => {
+  event.preventDefault();
+  let result;
+  try { result = await api("/api/add", Object.fromEntries(new FormData(event.target))); } catch (error) { $("addError").textContent = error.message; return; }
+  event.target.reset(); $("addDialog").close(); go("mine"); await load();
+  toast(result.matched ? "You already had this job, so it was moved to your shortlist." : "Added to your shortlist.");
+};
+for (const button of [$("clear"), document.querySelector(".tray .close")]) button.append(icon("close"));
+if (TABS[location.hash.slice(1)]) tab = location.hash.slice(1);
+history.replaceState({ tab, company: filters.company }, "", "#" + tab);
+drawTop(); syncFilters(); filterBar();
+load();
+</script>
+<script data-goatcounter="https://sgtechjobs.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
+</body>
+</html>

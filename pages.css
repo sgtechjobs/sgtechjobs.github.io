@@ -1,0 +1,62 @@
+/* The job-type and employer pages on the public site. Colours match index.html. */
+:root { color-scheme:light dark;
+  --bg:light-dark(#f6f7f9, #0b0f14); --panel:light-dark(#fff, #121820); --ink:light-dark(#111827, #e5e7eb); --soft:light-dark(#5b6472, #9ca3af);
+  --line:light-dark(#e5e7eb, #1f2937); --accent:light-dark(#047857, #34d399); --tint:light-dark(#ecfdf5, #0f2a20);
+  --bar:light-dark(#6cc7a4, #1f7a5a); --band:light-dark(#063c2e, #08261e); --band-soft:#b5d9cb; }
+:root[data-theme=light] { color-scheme:light; } :root[data-theme=dark] { color-scheme:dark; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 Inter, "Segoe UI", system-ui, -apple-system, sans-serif; -webkit-font-smoothing:antialiased; }
+a { color:inherit; } :focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:4px; }
+h1, h2, p, ul, table { margin:0; } ul { padding:0; list-style:none; }
+.wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+
+.top { background:var(--panel); border-bottom:1px solid var(--line); }
+.top .wrap { display:flex; align-items:center; justify-content:space-between; height:60px; }
+.brand { display:flex; align-items:center; gap:9px; font-size:16px; font-weight:700; letter-spacing:-.01em; text-decoration:none; } .brand svg { width:26px; height:26px; }
+.top .all { color:var(--accent); font-weight:600; text-decoration:none; } .top .all:hover { text-decoration:underline; }
+
+/* The one loud part of the page */
+.band { background:var(--band); color:#fff; padding:52px 0 48px; }
+.band .logo { width:56px; height:56px; border-radius:14px; margin-bottom:18px; }
+h1 { font-size:clamp(30px, 5.4vw, 48px); line-height:1.08; letter-spacing:-.03em; font-weight:700; text-wrap:balance; }
+.band p { max-width:62ch; margin-top:16px; font-size:17px; color:var(--band-soft); text-wrap:pretty; } .band .small { margin-top:6px; font-size:14px; }
+.button { display:inline-flex; align-items:center; min-height:44px; margin-top:26px; padding:0 20px; border-radius:10px; background:#fff; color:#063c2e; font-weight:600; text-decoration:none; }
+.button:hover { background:#d9f2e8; } .band :focus-visible { outline-color:#fff; }
+
+section { margin-top:44px; } h2 { font-size:21px; letter-spacing:-.015em; margin-bottom:14px; }
+.hint { color:var(--soft); font-size:13px; margin-top:10px; max-width:75ch; }
+
+.pills { display:flex; flex-wrap:wrap; gap:8px; }
+.pills li > * { display:inline-flex; align-items:center; gap:8px; min-height:38px; padding:0 14px; background:var(--panel); border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; text-decoration:none; }
+.pills span:not(.logo) { background:none; } .pills a:hover { border-color:var(--accent); color:var(--accent); } .pills .logo { width:24px; height:24px; border-radius:6px; font-size:12px; margin-left:-6px; padding:2px; }
+.pills b { color:var(--soft); font-weight:500; font-variant-numeric:tabular-nums; }
+
+/* Pay scale: the bar is the middle half of listings, the line is the median */
+.scale { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+.scale th { text-align:left; font-size:13px; font-weight:500; color:var(--soft); padding:0 0 8px; } .scale td { padding:12px 0; border-top:1px solid var(--line); vertical-align:middle; }
+.scale .level { width:200px; padding-right:16px; font-weight:600; } .scale small { display:block; font-size:13px; font-weight:400; color:var(--soft); }
+.scale .median { width:190px; text-align:right; padding-left:20px; font-weight:700; font-size:17px; } .scale th.median { font-size:13px; font-weight:500; }
+.ticks { position:relative; display:block; height:18px; } .ticks i { position:absolute; font-style:normal; transform:translateX(-50%); } .ticks i:first-child { transform:none; } .ticks i:last-child { transform:translateX(-100%); }
+.track { position:relative; display:block; height:28px; background:repeating-linear-gradient(90deg, var(--line) 0 1px, transparent 1px var(--step)); border-right:1px solid var(--line); }
+.track i { position:absolute; top:8px; height:12px; border-radius:4px; background:var(--bar); min-width:4px; }
+.track b { position:absolute; top:3px; width:3px; height:22px; margin-left:-1.5px; border-radius:2px; background:var(--ink); box-shadow:0 0 0 2px var(--bg); }
+
+.jobs { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+.jobs li { display:grid; grid-template-columns:40px minmax(0,1fr) auto; gap:0 16px; padding:16px 20px; border-top:1px solid var(--line); } .jobs li:first-child { border-top:0; }
+.jobs.plain li { grid-template-columns:minmax(0,1fr) auto; }
+.jobs a { font-weight:600; font-size:16px; line-height:1.35; text-decoration:none; overflow-wrap:anywhere; } .jobs a:hover { color:var(--accent); text-decoration:underline; }
+.jobs .firm { display:block; color:var(--soft); font-size:14px; margin-top:2px; } .jobs p { color:var(--soft); font-size:14px; margin-top:8px; max-width:68ch; overflow-wrap:anywhere; }
+.jobs .side { text-align:right; white-space:nowrap; font-size:13px; color:var(--soft); } .jobs .side b { display:block; font-size:15px; color:var(--accent); font-variant-numeric:tabular-nums; }
+.logo { display:inline-grid; place-items:center; flex:none; width:40px; height:40px; border-radius:10px; font-weight:700; font-size:16px; overflow:hidden;
+  background:light-dark(hsl(var(--h) 55% 93%), hsl(var(--h) 30% 18%)); color:light-dark(hsl(var(--h) 45% 30%), hsl(var(--h) 60% 78%)); }
+.logo.img { background:#fff; border:1px solid var(--line); padding:4px; } .logo img { width:100%; height:100%; object-fit:contain; }
+
+.foot { margin-top:56px; padding:24px 0 48px; border-top:1px solid var(--line); color:var(--soft); font-size:13px; }
+
+@media (max-width:640px) {
+  .wrap { padding:0 16px; } .band { padding:36px 0 34px; } section { margin-top:36px; }
+  .scale, .scale tbody { display:block; } .scale tr { display:grid; grid-template-columns:1fr auto; border-top:1px solid var(--line); padding:12px 0; } .scale tr:first-child { border-top:0; padding-bottom:0; }
+  .scale td { border:0; padding:0; } .scale .level, .scale .median { width:auto; } .scale .bar { grid-row:2; grid-column:1 / -1; padding-top:8px; } .scale tr:first-child .level, .scale tr:first-child .median { display:none; }
+  .scale tr:first-child .bar { grid-row:1; padding:0; }
+  .jobs li { padding:16px; gap:0 12px; } .jobs .side { grid-column:2; text-align:left; white-space:normal; margin-top:6px; } .jobs.plain .side { grid-column:1; } .jobs .side b { display:inline; margin-right:8px; }
+}
